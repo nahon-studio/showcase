@@ -17,6 +17,7 @@
     "games/apricot-and-acorn/game.json",
     "games/claw-fate/game.json",
     "games/trickstep/game.json",
-    "games/roulette-vanguard/game.json"
+    "games/roulette-vanguard/game.json",
+    "games/kill-the-slop/game.json"
   ]
 }

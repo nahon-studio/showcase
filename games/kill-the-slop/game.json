@@ -11,10 +11,10 @@
   "banner": "games/kill-the-slop/banner.webp",
   "bannerTextPosition": "center-left",
   "bannerFocus": {
-    "x": 72,
-    "y": 50
+    "x": 74,
+    "y": 52
   },
-  "bannerAlt": "여행자와 담우가 청동골 동쪽 나무다리 위에 서 있고, 아래로 초록빛 강물이 흐르는 실제 플레이 화면.",
+  "bannerAlt": "주조장의 청동 인장 위에 선 백면종과, 그 앞에 나란히 선 여행자와 수리공 담우를 게임 속 픽셀로 담은 타이틀 장면.",
   "cover": "games/kill-the-slop/cover.webp",
   "platforms": [
     {

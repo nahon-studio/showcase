@@ -54,6 +54,12 @@ function gameURL(id) {
   return localURL(`game.html?id=${encodeURIComponent(id)}`);
 }
 
+// Opening films can also ship inside a game's own media directory.
+function localMovieURL(path, gameID) {
+  if (typeof path !== "string" || !path.startsWith(`games/${gameID}/`) || !/^[a-zA-Z0-9_./-]+\.mp4$/i.test(path)) return null;
+  return localURL(path);
+}
+
 // Accept video URLs, never arbitrary iframe HTML or arbitrary embed hosts.
 function youtubeVideoID(value) {
   if (typeof value !== "string" || !value.trim()) return null;
@@ -113,7 +119,7 @@ function validateGame(game) {
   }
   if (game.videos !== undefined && !Array.isArray(game.videos)) throw new Error("videos must be an array.");
   for (const video of game.videos || []) {
-    if (!video || typeof video.url !== "string" || (video.url && !youtubeVideoID(video.url))) throw new Error("Use a valid YouTube video URL.");
+    if (!video || typeof video.url !== "string" || (video.url && !youtubeVideoID(video.url) && !localMovieURL(video.url, game.id))) throw new Error("Use a YouTube URL or an MP4 in the game directory.");
     if (video.title !== undefined && typeof video.title !== "string") throw new Error("Video title must be text.");
     if (video.poster) localURL(video.poster);
   }

@@ -21,7 +21,7 @@
 .product-layout { display: grid; grid-template-columns: minmax(0, 2.16fr) minmax(280px, 1fr); gap: 28px; align-items: start; }
 .media-browser { min-width: 0; }
 .media-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; background: #070f14; overflow: hidden; border-radius: 5px; }
-.media-stage > button, .media-stage > iframe { width: 100%; height: 100%; position: absolute; inset: 0; padding: 0; border: 0; }
+.media-stage > button, .media-stage > iframe, .media-stage > video { width: 100%; height: 100%; position: absolute; inset: 0; padding: 0; border: 0; }
 .media-image-button { background: #070f14; color: #fff; }
 .media-image-button img { width: 100%; height: 100%; object-fit: contain; }
 .media-enlarge { position: absolute; bottom: 15px; right: 16px; border: 1px solid #ffffff40; background: #10202cbf; padding: 8px 11px; border-radius: 4px; font-size: 11px; opacity: .85; }

@@ -26,7 +26,7 @@ async function loadDetail() {
     }
     const game = detail.game;
     detail.media = [
-      ...(game.videos || []).filter(video => youtubeVideoID(video.url)).map(video => ({ ...video, type: "video", id: youtubeVideoID(video.url), title: video.title || "게임 트레일러" })),
+      ...(game.videos || []).filter(video => video.url).map(video => ({ ...video, type: "video", id: youtubeVideoID(video.url), file: localMovieURL(video.url, game.id), title: video.title || "게임 트레일러" })),
       ...screenshots(game).map((shot, index) => ({ ...shot, type: "image", shotIndex: index }))
     ];
     detail.current = 0;
@@ -91,8 +91,8 @@ function renderDetail() {
           <div class="media-thumbnails" id="media-thumbnails" role="group" aria-label="영상과 스크린샷 선택">
             ${detail.media.map((item, index) => `<button class="media-thumbnail" type="button" data-media="${index}" aria-pressed="false" aria-controls="media-stage" aria-label="${item.type === "video" ? `영상: ${escapeHTML(item.title)}` : `스크린샷 ${item.shotIndex + 1}: ${escapeHTML(item.alt)}`}"><img src="${escapeHTML(localURL(item.type === "video" ? item.poster || game.banner : item.src))}" alt="" loading="lazy">${item.type === "video" ? '<span class="thumbnail-play" aria-hidden="true">▶</span><span class="thumbnail-mark">TRAILER</span>' : `<span class="thumbnail-mark">${pad(item.shotIndex + 1)}</span>`}</button>`).join("")}
           </div>
-          <a id="youtube-link" class="youtube-link" target="_blank" rel="noopener noreferrer" hidden>YouTube에서 직접 보기 ↗</a>
-          <p class="media-help">${videos.length ? "영상이 재생되지 않으면 YouTube에서 직접 볼 수 있습니다." : "트레일러는 준비 중입니다."} 이미지를 누르면 크게 볼 수 있습니다.</p>
+          <a id="video-link" class="youtube-link" target="_blank" rel="noopener noreferrer" hidden></a>
+          <p class="media-help">${videos.length ? "영상은 새 탭에서도 볼 수 있습니다." : "트레일러는 준비 중입니다."} 이미지를 누르면 크게 볼 수 있습니다.</p>
         </section>
         <aside class="product-summary" aria-label="게임 정보와 플랫폼">
           <img class="summary-cover" src="${escapeHTML(localURL(game.cover || game.banner))}" alt="${escapeHTML(game.bannerAlt)}">
@@ -119,14 +119,18 @@ function selectMedia(index, revealThumbnail = true) {
   const item = detail.media[detail.current];
   // Replacing the stage also removes the old iframe and stops its audio.
   $("#media-stage").innerHTML = item.type === "video"
-    ? `<button type="button" class="video-poster" data-play-video aria-label="${escapeHTML(item.title)} 재생"><img src="${escapeHTML(localURL(item.poster || detail.game.banner))}" alt=""><span class="video-play"><span class="video-play-symbol" aria-hidden="true">▶</span><strong>${escapeHTML(item.title)}</strong><small>YouTube 트레일러 재생</small></span></button>`
+    ? `<button type="button" class="video-poster" data-play-video aria-label="${escapeHTML(item.title)} 재생"><img src="${escapeHTML(localURL(item.poster || detail.game.banner))}" alt=""><span class="video-play"><span class="video-play-symbol" aria-hidden="true">▶</span><strong>${escapeHTML(item.title)}</strong><small>${item.file ? "오프닝 영상 재생" : "YouTube 트레일러 재생"}</small></span></button>`
     : `<button type="button" class="media-image-button" data-enlarge aria-label="스크린샷 ${item.shotIndex + 1} 확대 보기"><img src="${escapeHTML(localURL(item.src))}" alt="${escapeHTML(item.alt)}" decoding="async"><span class="media-enlarge" aria-hidden="true">⛶ 크게 보기</span></button>`;
   $("#media-caption").textContent = item.type === "video" ? item.title : item.caption || item.alt;
   $("#media-count").textContent = `${pad(detail.current + 1)} / ${pad(detail.media.length)}`;
   $("#media-prev").disabled = detail.media.length < 2;
   $("#media-next").disabled = detail.media.length < 2;
-  $("#youtube-link").hidden = item.type !== "video";
-  if (item.type === "video") $("#youtube-link").href = `https://www.youtube.com/watch?v=${item.id}`;
+  const link = $("#video-link");
+  link.hidden = item.type !== "video";
+  if (item.type === "video") {
+    link.href = item.file || `https://www.youtube.com/watch?v=${item.id}`;
+    link.textContent = item.file ? "영상 새 탭에서 보기 ↗" : "YouTube에서 직접 보기 ↗";
+  }
   $$(".media-thumbnail").forEach((button, i) => {
     const selected = i === detail.current;
     button.classList.toggle("active", selected);
@@ -138,6 +142,18 @@ function selectMedia(index, revealThumbnail = true) {
 function playVideo() {
   const item = detail.media[detail.current];
   if (item?.type !== "video") return;
+  if (item.file) {
+    const player = document.createElement("video");
+    player.src = item.file;
+    player.poster = localURL(item.poster || detail.game.banner);
+    player.controls = true;
+    player.playsInline = true;
+    player.setAttribute("aria-label", item.title);
+    $("#media-stage").replaceChildren(player);
+    player.focus();
+    player.play().catch(() => { /* Native controls remain available for manual playback. */ });
+    return;
+  }
   const iframe = document.createElement("iframe");
   iframe.src = `https://www.youtube-nocookie.com/embed/${item.id}?autoplay=1&rel=0&playsinline=1`;
   iframe.title = `${detail.game.title} — ${item.title}`;
@@ -179,7 +195,7 @@ function moveLightbox(step) {
 function attachSwipe(element, onMove) {
   let start = null;
   element.addEventListener("touchstart", event => {
-    start = event.touches.length === 1 ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null;
+    start = !event.target.closest("video") && event.touches.length === 1 ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null;
   }, { passive: true });
   element.addEventListener("touchend", event => {
     if (!start) return;
@@ -205,7 +221,7 @@ $("#game-content").addEventListener("click", event => {
   else if (target.id === "detail-retry") loadDetail();
 });
 $("#game-content").addEventListener("keydown", event => {
-  if (!event.target.closest(".media-browser") || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+  if (event.target.closest("video") || !event.target.closest(".media-browser") || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
   event.preventDefault();
   const focused = event.target.closest("[data-media]");
   const from = focused ? Number(focused.dataset.media) : detail.current;
@@ -232,6 +248,6 @@ $("#lightbox").addEventListener("click", event => {
   if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) event.currentTarget.close();
 });
 attachSwipe($("#lightbox .gallery-image-wrap"), moveLightbox);
-window.addEventListener("pagehide", () => { $("#media-stage iframe")?.remove(); });
+window.addEventListener("pagehide", () => { $("#media-stage iframe, #media-stage video")?.remove(); });
 window.addEventListener("pageshow", event => { if (event.persisted && detail.game) selectMedia(detail.current, false); });
 loadDetail();

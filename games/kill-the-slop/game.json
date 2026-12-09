@@ -1,0 +1,111 @@
+{
+  "id": "kill-the-slop",
+  "title": "KILL THE SLOP",
+  "tagline": "세 종의 울림에서 진짜 수리공을 찾아라",
+  "description": "AI가 빚은 슬롭 사이에서 종소리를 단서로 수리공 담우를 찾으세요. 둘이서 동쪽 다리를 건너면, 매번 길이 바뀌는 주조장에서 한 턴씩 슬롭과 맞섭니다.",
+  "genre": "TURN-BASED · ROGUELIKE RPG",
+  "status": "coming-soon",
+  "featured": false,
+  "visible": true,
+  "demo": false,
+  "banner": "games/kill-the-slop/banner.webp",
+  "bannerTextPosition": "bottom-left",
+  "bannerFocus": {
+    "x": 64,
+    "y": 52
+  },
+  "bannerAlt": "이끼 낀 청동골 공방 앞에서 망치를 든 수리공과 여행자가 커다란 종껍질 슬롭을 마주한다.",
+  "cover": "games/kill-the-slop/cover.webp",
+  "platforms": [
+    {
+      "type": "steam",
+      "url": ""
+    },
+    {
+      "type": "stove",
+      "url": ""
+    }
+  ],
+  "videos": [
+    {
+      "url": "games/kill-the-slop/gameplay.mp4",
+      "title": "KILL THE SLOP 플레이 영상",
+      "poster": "games/kill-the-slop/trailer-poster.webp"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "games/kill-the-slop/01-village.webp",
+      "alt": "이끼 지붕을 얹은 청동골의 공방과 약초밭 사이에 여행자가 서 있다.",
+      "caption": "세 종지기가 사는 청동골에서 여행을 시작합니다."
+    },
+    {
+      "src": "games/kill-the-slop/02-resonance.webp",
+      "alt": "화덕 앞에서 울린 종의 파문이 남빛으로 물든 마을을 가로지른다.",
+      "caption": "종을 울리고 저마다 다른 울림을 들어 보세요."
+    },
+    {
+      "src": "games/kill-the-slop/03-smith.webp",
+      "alt": "망치와 종의 흔적을 알아본 수리공 담우가 여행자와의 동행을 제안한다.",
+      "caption": "종소리를 기억하는 수리공 담우가 길을 함께합니다."
+    },
+    {
+      "src": "games/kill-the-slop/04-bridge.webp",
+      "alt": "여행자와 담우가 마을 동쪽의 개울을 가로지르는 나무다리 위에 서 있다.",
+      "caption": "동쪽 다리를 건너면 가라앉은 주조장으로 향합니다."
+    },
+    {
+      "src": "games/kill-the-slop/05-map.webp",
+      "alt": "탐사도에 두 사람이 지나온 작업실과 그 사이를 잇는 통로가 표시돼 있다.",
+      "caption": "들어갈 때마다 배치가 달라지는 주조장의 길을 밝혀 갑니다."
+    },
+    {
+      "src": "games/kill-the-slop/06-repel.webp",
+      "alt": "여행자 주위 여덟 칸에 청록빛 종의 파문이 퍼지고 슬롭이 밀려난다.",
+      "caption": "밀어내는 종으로 포위를 뚫고 다음 한 걸음을 확보하세요."
+    },
+    {
+      "src": "games/kill-the-slop/07-hammer.webp",
+      "alt": "담우 앞쪽 여러 칸에 망치의 충격이 번지며 슬롭들에게 피해 숫자가 뜬다.",
+      "caption": "담우의 모루 강타는 앞쪽 두 줄의 적을 함께 칩니다."
+    },
+    {
+      "src": "games/kill-the-slop/08-equipment.webp",
+      "alt": "가방에서 주조공 방패를 선택한 뒤 여행자와 담우의 공격과 방어 변화를 비교하는 화면.",
+      "caption": "방패 한 벌을 누구에게 건넬지, 바뀌는 수치를 보고 결정하세요."
+    },
+    {
+      "src": "games/kill-the-slop/09-bell.webp",
+      "alt": "수리한 큰 종 옆의 계단에 일행이 도착하고 지하 2층으로 가는 길이 열린다.",
+      "caption": "담우가 고친 큰 종 곁에서 한 층 더 내려갑니다."
+    },
+    {
+      "src": "games/kill-the-slop/10-hundred-faces.webp",
+      "alt": "잿불 주형실의 백면종이 세로로 공격할 줄을 밝히고 여행자와 담우가 맞선다.",
+      "caption": "백면종이 숨을 들이쉬면 빛나는 줄에서 벗어나세요."
+    }
+  ],
+  "about": [
+    "청동골에는 종이 셋, 종지기도 셋입니다. 겉모습만으로는 누가 진짜 수리공인지 알기 어렵습니다. 텃밭과 화덕, 나루의 종을 울려 보세요. 소리를 기억해 두면 누구에게 동행을 청할지 알 수 있습니다.",
+    "담우와 동쪽 다리를 건너 가라앉은 주조장으로 내려가세요. 여행자가 한 걸음 옮기면 담우와 슬롭도 한 번씩 움직입니다. 여행자의 종으로 포위를 풀고 담우의 망치로 앞줄을 쳐낼 수 있습니다. 가장 먼 작업실의 깨진 종을 고치면, 백면종이 기다리는 잿불 주형실로 내려가는 계단이 열립니다."
+  ],
+  "features": [
+    "종의 파문과 소리로 진짜 수리공을 찾는 마을 탐험",
+    "들어갈 때마다 작업실과 통로가 바뀌는 2층 던전",
+    "밀어내는 종과 모루 강타를 번갈아 쓰는 턴제 전투",
+    "두 사람의 능력치를 비교해 나눠 쓰는 장비 6종과 소모품 4종"
+  ],
+  "developer": "NAHON Studio",
+  "releaseDate": "추후 공개",
+  "players": "싱글 플레이",
+  "languages": [
+    "한국어"
+  ],
+  "tags": [
+    "턴제 RPG",
+    "로그라이크",
+    "픽셀 아트",
+    "동료",
+    "던전 탐험"
+  ]
+}

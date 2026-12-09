@@ -174,7 +174,11 @@ def validate_game(file):
                 fail(file, f"videos[{index}].url은 문자열이어야 합니다.")
                 continue
             if video["url"] and not youtube_video_id(video["url"]):
-                fail(file, f"videos[{index}].url에 유효한 HTTPS YouTube 영상 주소가 필요합니다.")
+                url = video["url"]
+                if url.startswith(f"games/{game['id']}/") and re.fullmatch(r"[a-zA-Z0-9_./-]+\.mp4", url, re.IGNORECASE):
+                    local_file(url, file)
+                else:
+                    fail(file, f"videos[{index}].url에는 YouTube 주소 또는 게임 폴더의 MP4 경로가 필요합니다.")
             if "title" in video and not isinstance(video["title"], str):
                 fail(file, f"videos[{index}].title은 문자열이어야 합니다.")
             if video.get("poster"):

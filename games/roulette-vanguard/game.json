@@ -8,14 +8,14 @@
   "featured": false,
   "visible": true,
   "demo": false,
-  "banner": "games/roulette-vanguard/opening.webp",
+  "banner": "games/roulette-vanguard/vanguard-title.webp",
   "bannerTextPosition": "bottom-left",
   "bannerFocus": {
     "x": 52,
     "y": 48
   },
-  "bannerAlt": "Roulette Vanguard 타이틀 아래, 커다란 황동 룰렛 위에서 픽셀 병사들이 맞붙는 장면",
-  "cover": "games/roulette-vanguard/opening.webp",
+  "bannerAlt": "금빛 VANGUARD 타이틀 아래 회전하는 황동 룰렛 위에서 쇠구슬이 룩 가드를 선택한 장면",
+  "cover": "games/roulette-vanguard/vanguard-title.webp",
   "platforms": [
     {
       "type": "steam",
@@ -24,9 +24,9 @@
   ],
   "screenshots": [
     {
-      "src": "games/roulette-vanguard/opening.webp",
-      "alt": "Roulette Vanguard 타이틀 아래, 커다란 황동 룰렛 위에서 픽셀 병사들이 맞붙는 장면",
-      "caption": "황동 룰렛 위에서 병사들이 검과 화살을 주고받습니다. 성으로 들어가 첫 원정을 준비하세요."
+      "src": "games/roulette-vanguard/vanguard-title.webp",
+      "alt": "금빛 VANGUARD 타이틀 아래 회전하는 황동 룰렛 위에서 쇠구슬이 룩 가드를 선택한 장면",
+      "caption": "룰렛 위에서 전투를 벌이던 병사들 사이로 쇠구슬이 멈춥니다. 이번 선택은 룩 가드입니다."
     },
     {
       "src": "games/roulette-vanguard/keep.webp",
@@ -35,17 +35,17 @@
     },
     {
       "src": "games/roulette-vanguard/roulette-spin.webp",
-      "alt": "병사 초상과 봉인 문양이 새겨진 황동 룰렛의 바깥 레일을 쇠구슬이 도는 장면",
+      "alt": "작은 도트 병사들과 미스터리 봉인이 둘러선 황동 룰렛의 바깥 레일에서 쇠구슬이 구르는 모습",
       "caption": "쇠구슬이 어느 병사의 칸에 멈출까? 물음표 칸에서는 등급까지 비밀입니다."
     },
     {
       "src": "games/roulette-vanguard/recruit-reveal.webp",
-      "alt": "룰렛 한가운데에 당첨된 공성 기술자의 초상이 금빛 입자와 함께 나타난 장면",
+      "alt": "봉인이 열린 룰렛 한가운데, 대포를 든 공성 기술자의 필드 스프라이트가 금빛 효과와 함께 나타난 모습",
       "caption": "영웅 등급 공성 기술자가 원정대에 합류합니다."
     },
     {
       "src": "games/roulette-vanguard/formation.webp",
-      "alt": "네 장의 출전 병사 카드와 대기 병사 초상 아래에 병종 조합과 유물이 표시된 편성 화면",
+      "alt": "투구와 무기가 보이는 네 명의 출전 병사 카드 아래 대기 병사들이 늘어서고, 오른쪽에 석궁병의 기술이 표시된 편성 화면",
       "caption": "병사 카드를 끌어 네 명의 출전 순서를 정하고, 함께 발동할 기술을 확인하세요."
     },
     {
@@ -87,5 +87,11 @@
     "픽셀 아트",
     "파티 편성"
   ],
-  "videos": []
+  "videos": [
+    {
+      "url": "games/roulette-vanguard/vanguard-opening.mp4",
+      "title": "Roulette Vanguard 오프닝",
+      "poster": "games/roulette-vanguard/vanguard-title.webp"
+    }
+  ]
 }

@@ -12,14 +12,19 @@
   "bannerTextPosition": "center-left",
   "bannerFocus": {
     "x": 65,
-    "y": 50
+    "y": 62
   },
-  "bannerAlt": "트럼프 카드 안으로 횃불을 켠 지하성이 층층이 이어지고, 꼭대기에는 용의 그림자가 드리워져 있다.",
+  "bannerAlt": "네 가지 트럼프 무늬가 그려진 텐트 사이로 모닥불이 타오르고, 병사들이 야영하는 모습. 멀리 성문과 돌다리가 보인다.",
   "platforms": [
     { "type": "steam", "url": "" },
     { "type": "stove", "url": "" }
   ],
   "screenshots": [
+    {
+      "src": "games/trickstep/opening-camp.webp",
+      "caption": "오프닝 타이틀 · 네 무늬 야영지",
+      "alt": "카드 무늬 텐트 네 동과 모닥불이 보이는 야영지. 왼쪽에 TrickStep: Deal & Dungeon 로고가 있고, 시작 메뉴에서 새 원정이 선택되어 있다."
+    },
     {
       "src": "games/trickstep/formation.webp",
       "caption": "모렌 초소에서 출격 준비",

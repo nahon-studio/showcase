@@ -89,6 +89,11 @@
   ],
   "videos": [
     {
+      "url": "games/roulette-vanguard/vanguard-gameplay.mp4",
+      "title": "플레이 하이라이트 · 룰렛 소집에서 첫 전투까지",
+      "poster": "games/roulette-vanguard/vanguard-gameplay.webp"
+    },
+    {
       "url": "games/roulette-vanguard/vanguard-opening.mp4",
       "title": "Roulette Vanguard 오프닝",
       "poster": "games/roulette-vanguard/vanguard-title.webp"

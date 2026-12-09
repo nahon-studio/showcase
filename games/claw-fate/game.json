@@ -77,5 +77,11 @@
     "파티 편성",
     "자동 전투"
   ],
-  "videos": []
+  "videos": [
+    {
+      "url": "games/claw-fate/claw-fate-gameplay.mp4",
+      "title": "CLAW FATE · 오프닝과 첫 원정",
+      "poster": "games/claw-fate/01-title.webp"
+    }
+  ]
 }

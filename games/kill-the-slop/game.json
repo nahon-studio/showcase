@@ -9,12 +9,12 @@
   "visible": true,
   "demo": false,
   "banner": "games/kill-the-slop/banner.webp",
-  "bannerTextPosition": "bottom-left",
+  "bannerTextPosition": "center-left",
   "bannerFocus": {
-    "x": 64,
-    "y": 52
+    "x": 72,
+    "y": 50
   },
-  "bannerAlt": "이끼 낀 청동골 공방 앞에서 망치를 든 수리공과 여행자가 커다란 종껍질 슬롭을 마주한다.",
+  "bannerAlt": "여행자와 담우가 청동골 동쪽 나무다리 위에 서 있고, 아래로 초록빛 강물이 흐르는 실제 플레이 화면.",
   "cover": "games/kill-the-slop/cover.webp",
   "platforms": [
     {
@@ -66,7 +66,7 @@
     },
     {
       "src": "games/kill-the-slop/07-hammer.webp",
-      "alt": "담우 앞쪽 여러 칸에 망치의 충격이 번지며 슬롭들에게 피해 숫자가 뜬다.",
+      "alt": "담우가 작업실 오른편을 향해 망치를 휘두르자 주황색으로 표시된 공격 범위에 충격이 퍼진다.",
       "caption": "담우의 모루 강타는 앞쪽 두 줄의 적을 함께 칩니다."
     },
     {

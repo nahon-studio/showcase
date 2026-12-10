@@ -1,0 +1,117 @@
+{
+  "id": "secret-of-the-seven-lies",
+  "title": "일곱 거짓말의 비밀",
+  "tagline": "삼백 년 전 무너진 종탑이 다시 울린다.",
+  "description": "이르벤 마을의 견습생 레인은 밤마다 들리는 종소리를 따라 북쪽 숲으로 향합니다. 일곱 왕국이 맺은 잿빛 서약의 비밀을 좇는 픽셀 아트 액션 RPG입니다.",
+  "genre": "ACTION RPG · FANTASY",
+  "status": "in-development",
+  "featured": false,
+  "visible": true,
+  "demo": false,
+  "banner": "games/secret-of-the-seven-lies/banner.webp",
+  "bannerAlt": "속삭이는 숲의 나무다리 북쪽에서 검사가 푸른 검기를 휘두르고 보랏빛 소환진이 빛나는 장면",
+  "bannerTextPosition": "bottom-left",
+  "bannerFocus": {
+    "x": 66,
+    "y": 47
+  },
+  "platforms": [
+    {
+      "type": "steam",
+      "url": ""
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "games/secret-of-the-seven-lies/forest-battle.webp",
+      "alt": "속삭이는 숲에서 검사가 푸른 검기를 휘두르고 머리 위에 레벨 업 표시가 뜬 장면",
+      "caption": "숲의 매복을 돌파한 순간, 검사가 한 레벨 성장합니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/character-creation.webp",
+      "alt": "일곱 직업 목록에서 술사를 선택한 캐릭터 생성 화면",
+      "caption": "검과 방패를 들지, 지팡이로 화염구를 쏠지 정하고 모험가의 모습을 꾸밉니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/captain-vera.webp",
+      "alt": "이르벤 북문에서 수비대장 베라가 밤마다 들리는 종소리를 묻는 대화 장면",
+      "caption": "“밤마다 울리는 종소리 들었지?” 이르벤의 수비대장 베라가 레인을 불러 세웁니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/bell-tower.webp",
+      "alt": "무너진 종탑에서 금빛 방패막기에 둘러싸인 검사가 종지기 망령 앞에서 검기를 펼치는 장면",
+      "caption": "무너진 종탑에서 종지기 망령과 맞섭니다. 방패막기를 켜고 망령에게 다가가 회전베기를 씁니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/equipment.webp",
+      "alt": "푸른 장비를 착용한 성기사 옆에 장착한 장비 목록과 세트 효과가 표시된 화면",
+      "caption": "무기와 방어구를 바꾸면 모험가의 모습도 달라집니다. 같은 세트의 장비를 모으면 추가 효과를 얻습니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/belmoa.webp",
+      "alt": "푸른 바다와 나무 부두가 보이는 항구도시 벨모아의 거리",
+      "caption": "벨모아 부두에는 항만장과 선원들이 모여 있습니다. 이곳에서 배를 타고 서리 고개로 건너갑니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/hollowfrost.webp",
+      "alt": "눈 덮인 지붕과 나무 사이로 돌길이 이어지는 서리마루 광장",
+      "caption": "서리마루에서는 족장 바르가를 만나 빙결 동굴로 가는 길을 따라갑니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/frost-witch.webp",
+      "alt": "빙결 동굴에서 서리 마녀 니벨의 얼음이 술사 앞에서 부서지는 장면",
+      "caption": "서리 마녀 니벨과의 전투. 얼음이 터지는 자리를 피해 지팡이로 반격합니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/dune-sea.webp",
+      "alt": "모래 언덕과 바위 사이에서 적들이 성기사를 발견한 사막 필드",
+      "caption": "오아시스 마을 사르한을 벗어나자 모래벌판의 적들이 다가옵니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/crafting.webp",
+      "alt": "대장간 제작 탭에 회복 물약과 장신구 레시피, 선택한 레시피의 재료가 표시된 화면",
+      "caption": "모아 둔 재료를 들고 대장간에 들러 다음 전투에 쓸 물약이나 장신구를 만듭니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/fallen-road.webp",
+      "alt": "주황빛 단풍나무가 늘어선 낙엽길에서 적을 만난 장면",
+      "caption": "가을목 너머 낙엽길에서 적들과 마주칩니다. 길 끝에는 잠든 왕도가 기다립니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/hourglass-rift.webp",
+      "alt": "모래시계 균열의 석조 통로에서 보랏빛 입구 곁에 선 성기사",
+      "caption": "모래시계 균열은 들어갈 때마다 길이 달라집니다. 다음 층으로 이어지는 계단을 찾아 내려갑니다."
+    }
+  ],
+  "about": [
+    "일곱 왕국이 잿빛 서약을 맺은 지 삼백 년. 이르벤 북쪽 숲에서 종소리가 들려옵니다. 소리가 나는 곳은 오래전에 무너진 종탑입니다. 견습생 레인은 수비대장 베라의 부름을 받고 마을을 나섭니다.",
+    "검사는 방패로 타격을 견딘 뒤 적진에서 회전베기를 쓰고, 술사는 거리를 벌려 화염구를 날립니다. 일곱 직업 중 하나를 골라 싸우고, 보스가 다음 공격을 예고하면 바닥에 표시된 범위에서 벗어나세요.",
+    "항구도시 벨모아에서 배를 타면 눈 덮인 서리 고개에 닿습니다. 여덟 장의 이야기를 따라 각지의 주민을 만나고, 마을에 돌아올 때는 사냥에서 챙긴 재료를 대장간으로 가져가세요."
+  ],
+  "features": [
+    "무기와 기술이 다른 일곱 직업, 새 장비를 입으면 모습까지 바뀌는 도트 캐릭터",
+    "보스의 체력이 줄어들면 공격 패턴이 달라지는 실시간 전투",
+    "장비 강화와 세트 효과, 몬스터에게서 얻은 재료로 만드는 물약과 장신구",
+    "들어갈 때마다 길이 바뀌는 서약의 균열과 연속 전투에 도전하는 벨모아 투기장"
+  ],
+  "developer": "NAHON Studio",
+  "releaseDate": "추후 공개",
+  "players": "싱글 플레이",
+  "languages": [
+    "한국어",
+    "영어(일부 대사 미번역)"
+  ],
+  "tags": [
+    "액션 RPG",
+    "픽셀 아트",
+    "판타지",
+    "스토리 중심"
+  ],
+  "videos": [
+    {
+      "url": "games/secret-of-the-seven-lies/gameplay.mp4",
+      "title": "플레이 하이라이트 · 이르벤에서 빙결 동굴까지",
+      "poster": "games/secret-of-the-seven-lies/poster.webp"
+    }
+  ]
+}

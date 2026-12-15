@@ -11,10 +11,10 @@
   "banner": "games/claw-fate/banner-0400.webp",
   "bannerTextPosition": "top-left",
   "bannerFocus": {
-    "x": 90,
+    "x": 70,
     "y": 77
   },
-  "bannerAlt": "붉은 커튼 사이로 황동 집게가 동료 한 명을 들어 올리고, 무대 위로 Deus Ex Claw: Hand of Fate 로고가 떠오른다.",
+  "bannerAlt": "붉은 커튼 사이로 기사 한 명을 집은 황동 집게가 흔들리고, 동료 다섯 명이 불빛을 따라 무대를 오간다.",
   "cover": "games/claw-fate/cover-0400.webp",
   "platforms": [
     {
@@ -25,8 +25,8 @@
   "screenshots": [
     {
       "src": "games/claw-fate/01-title-0400.webp",
-      "alt": "별이 빛나는 무대에서 황동 집게가 동료를 들어 올린 한국어 타이틀 화면",
-      "caption": "무대 위를 걷는 동료들 중 오늘은 누가 집게에 들릴까요?"
+      "alt": "별이 반짝이고 구름이 흐르는 무대 위, 집게에 매달린 기사와 동료들이 움직이는 한국어 타이틀 화면",
+      "caption": "오늘은 기사가 뽑혔네요. 다음엔 누가 집게에 매달릴까요?"
     },
     {
       "src": "games/claw-fate/02-silk-0400.webp",

@@ -8,14 +8,14 @@
   "featured": false,
   "visible": true,
   "demo": false,
-  "banner": "games/kill-the-slop/banner.webp",
+  "banner": "games/kill-the-slop/sunset-valley.webp",
   "bannerTextPosition": "top-left",
   "bannerFocus": {
     "x": 47,
     "y": 72
   },
-  "bannerAlt": "해가 지는 호수 너머로 새가 날고, 여행자와 브램이 종탑과 성 사이의 계곡을 내려다본다.",
-  "cover": "games/kill-the-slop/cover.webp",
+  "bannerAlt": "해 질 녘, 여행자와 브램이 호수를 내려다본다. 종탑에 걸린 깃발이 펄럭이고 노을을 가로질러 새 떼가 날아간다.",
+  "cover": "games/kill-the-slop/valley-cover.webp",
   "platforms": [
     {
       "type": "steam",
@@ -30,10 +30,15 @@
     {
       "url": "games/kill-the-slop/gameplay.mp4",
       "title": "에코 판타지아 0.23.0 · 공연 원정",
-      "poster": "games/kill-the-slop/trailer-poster.webp"
+      "poster": "games/kill-the-slop/valley-poster.webp"
     }
   ],
   "screenshots": [
+    {
+      "src": "games/kill-the-slop/title-menu.webp",
+      "alt": "별빛이 반짝이는 에코 판타지아 타이틀 화면. 호숫가에 선 여행자의 목도리가 바람에 흔들리고 아래에 모험 시작과 모험 기록 메뉴가 보인다.",
+      "caption": "에코 판타지아 · 모험 시작"
+    },
     {
       "src": "games/kill-the-slop/15-mirror.webp",
       "alt": "월광 예배당에서 월식의 셀레네가 일행 주위에 자줏빛 고리 두 겹을 펼친다.",

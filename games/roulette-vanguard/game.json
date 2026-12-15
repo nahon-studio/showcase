@@ -8,14 +8,14 @@
   "featured": false,
   "visible": true,
   "demo": false,
-  "banner": "games/roulette-vanguard/vanguard-gameplay.webp",
+  "banner": "games/roulette-vanguard/vanguard-terrace.webp",
   "bannerTextPosition": "bottom-left",
   "bannerFocus": {
     "x": 50,
-    "y": 34
+    "y": 50
   },
-  "bannerAlt": "노을 진 성채와 횃불 사이로 펼쳐진 황동 룰렛 위의 픽셀 병사들과 Roulette Vanguard 로고",
-  "cover": "games/roulette-vanguard/vanguard-cover.webp",
+  "bannerAlt": "노을 진 성채에 깃발이 펄럭이고, 룰렛 뱅가드 로고 아래 황동 룰렛이 돌며 병사들이 맞붙는다.",
+  "cover": "games/roulette-vanguard/vanguard-terrace.webp",
   "platforms": [
     {
       "type": "steam",
@@ -24,9 +24,9 @@
   ],
   "screenshots": [
     {
-      "src": "games/roulette-vanguard/vanguard-title.webp",
-      "alt": "노을 진 성채 아래 황동 룰렛과 선봉으로 뽑힌 룩 가드가 보이는 룰렛 뱅가드 타이틀 화면",
-      "caption": "룰렛 위에서 병사들이 자리를 바꿉니다. 쇠구슬이 멈춘 곳은 룩 가드의 칸입니다."
+      "src": "games/roulette-vanguard/vanguard-title-loop.webp",
+      "alt": "흔들리는 횃불 사이로 병사들이 룰렛을 따라 돌고, 튀어 오르던 쇠구슬이 룩 가드의 칸에 멈추는 한국어 타이틀 화면",
+      "caption": "황동 룰렛 위에서 병사들이 맞붙습니다. 쇠구슬이 멈추면 룩 가드가 선봉에 섭니다."
     },
     {
       "src": "games/roulette-vanguard/prologue.webp",
@@ -141,12 +141,12 @@
     {
       "url": "games/roulette-vanguard/vanguard-gameplay.mp4",
       "title": "쌍성 무장과 여우불 산성 원정 · 40초 플레이",
-      "poster": "games/roulette-vanguard/vanguard-gameplay.webp"
+      "poster": "games/roulette-vanguard/vanguard-terrace.webp"
     },
     {
       "url": "games/roulette-vanguard/vanguard-opening.mp4",
       "title": "Roulette Vanguard · 움직이는 타이틀",
-      "poster": "games/roulette-vanguard/vanguard-title.webp"
+      "poster": "games/roulette-vanguard/vanguard-title-loop.webp"
     }
   ]
 }

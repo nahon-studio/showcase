@@ -9,7 +9,7 @@
   "visible": true,
   "demo": false,
   "banner": "games/secret-of-the-seven-lies/dawn-banner.webp",
-  "bannerAlt": "초승달 아래 금이 간 종이 매달린 돌탑에서 붉은 목도리를 두른 레인이 호수 너머의 성을 바라보는 새벽 풍경",
+  "bannerAlt": "붉은 목도리를 두른 레인이 금이 간 종 아래 서 있다. 초승달 아래로 새 떼가 날아가고 호수에 비친 달빛이 일렁인다.",
   "bannerTextPosition": "bottom-left",
   "bannerFocus": {
     "x": 78,
@@ -24,7 +24,7 @@
   "screenshots": [
     {
       "src": "games/secret-of-the-seven-lies/dawn-01.webp",
-      "alt": "초승달과 금이 간 종 아래 서 있는 레인 옆으로 영문 로고와 한국어 시작 메뉴가 보이는 타이틀 화면",
+      "alt": "영문 로고와 한국어 시작 메뉴 옆으로 종탑에 선 레인이 보인다. 구름이 흐르고 호수 위로 새 세 마리가 날아간다.",
       "caption": "동이 트기 전, 레인은 종탑에서 호수 건너편의 성을 바라봅니다."
     },
     {

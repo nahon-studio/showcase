@@ -14,7 +14,7 @@
     "x": 81,
     "y": 50
   },
-  "bannerAlt": "초승달 아래 호수 한가운데 푸른 돌문이 빛나고, 망토를 두른 여행자와 고양이가 물가에서 문을 바라본다.",
+  "bannerAlt": "초승달 아래로 별똥별이 지나가고 푸른 돌문의 빛이 호수에 일렁인다. 망토를 두른 여행자와 고양이가 물가에서 문을 바라본다.",
   "cover": "games/starfall-chronicles/cover-0180.webp",
   "platforms": [
     {
@@ -29,7 +29,7 @@
   "screenshots": [
     {
       "src": "games/starfall-chronicles/01-moonlight-0180.webp",
-      "alt": "푸른빛을 띤 STARFALL CHRONICLES 로고 아래로 게임 시작 메뉴가 보이는 밤 호수",
+      "alt": "STARFALL CHRONICLES 로고에 별빛이 반짝이고 한국어 시작 메뉴 옆으로 달빛과 돌문의 빛이 물결에 흔들리는 타이틀 화면",
       "caption": "구름이 달을 스치고 물결에 빛이 번집니다. 게임을 시작하면 호수 위 돌문 너머로 별여울이 보입니다."
     },
     {

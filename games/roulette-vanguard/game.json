@@ -8,13 +8,13 @@
   "featured": false,
   "visible": true,
   "demo": false,
-  "banner": "games/roulette-vanguard/vanguard-title.webp",
+  "banner": "games/roulette-vanguard/vanguard-gameplay.webp",
   "bannerTextPosition": "bottom-left",
   "bannerFocus": {
     "x": 50,
-    "y": 6
+    "y": 34
   },
-  "bannerAlt": "Roulette Vanguard 타이틀 아래 황동 룰렛의 선봉 칸에 선 룩 가드",
+  "bannerAlt": "노을 진 성채와 횃불 사이로 펼쳐진 황동 룰렛 위의 픽셀 병사들과 Roulette Vanguard 로고",
   "cover": "games/roulette-vanguard/vanguard-cover.webp",
   "platforms": [
     {
@@ -25,78 +25,93 @@
   "screenshots": [
     {
       "src": "games/roulette-vanguard/vanguard-title.webp",
-      "alt": "Roulette Vanguard 타이틀 아래 황동 룰렛의 선봉 칸에 선 룩 가드",
-      "caption": "쇠구슬이 멈춘 자리에서 룩 가드가 선봉으로 뽑힙니다."
+      "alt": "노을 진 성채 아래 황동 룰렛과 선봉으로 뽑힌 룩 가드가 보이는 룰렛 뱅가드 타이틀 화면",
+      "caption": "룰렛 위에서 병사들이 자리를 바꿉니다. 쇠구슬이 멈춘 곳은 룩 가드의 칸입니다."
     },
     {
       "src": "games/roulette-vanguard/prologue.webp",
-      "alt": "노을 지는 성문 앞에서 동료의 귀환을 기다리는 세 병사",
-      "caption": "마지막 귀환자가 울리던 열두 번째 종. 그날 밤엔 종이 울리지 않았습니다."
+      "alt": "해 질 녘 성벽에 걸린 커다란 귀환의 종",
+      "caption": "해가 지면 성에서 귀환의 종을 울립니다. 마지막 종이 울리지 않은 밤, 원정이 시작됩니다."
+    },
+    {
+      "src": "games/roulette-vanguard/twin-stars.webp",
+      "alt": "출정 준비 화면에서 쌍월궁과 제비 망토를 장착한 모습",
+      "caption": "쌍월궁과 제비 망토를 함께 고르면 소집 룰렛의 두 별 칸에 모두 제비 궁수가 들어갑니다."
     },
     {
       "src": "games/roulette-vanguard/roulette-spin.webp",
-      "alt": "스물두 칸의 소집 룰렛 바깥쪽을 달리는 쇠구슬과 두 개의 미스터리 칸",
-      "caption": "스물두 칸 중 두 칸은 미스터리. 봉인 뒤에 누가 숨어 있을까요?"
+      "alt": "금빛 별과 푸른 별이 표시된 소집 룰렛을 도는 쇠구슬",
+      "caption": "쇠구슬이 칸막이를 넘을 때마다 후보가 바뀝니다. 물음표 칸의 병사는 구슬이 멈춰야 알 수 있습니다."
     },
     {
       "src": "games/roulette-vanguard/recruit-reveal.webp",
-      "alt": "소집 룰렛 네 번째 칸의 봉인이 풀리며 금빛 속에서 나타난 정예 조수 창병",
-      "caption": "네 번째 칸의 봉인이 풀리며 정예 조수 창병이 원정대에 합류합니다."
+      "alt": "금빛 별 칸에서 제비 궁수를 소집해 쌍월궁이 각성한 순간",
+      "caption": "제비 궁수가 합류하고 쌍월궁이 각성했습니다. 이번 원정에서 첫 사격의 추가 화살 피해가 2에서 4로 오릅니다."
+    },
+    {
+      "src": "games/roulette-vanguard/wanted-board.webp",
+      "alt": "원정 도감에서 살펴보는 여섯 수배범과 전리품",
+      "caption": "수배범을 쓰러뜨리면 다음 수호자전에서 전리품을 사용합니다. 함께 내보낼 병종을 미리 살펴보세요."
+    },
+    {
+      "src": "games/roulette-vanguard/brass-town.webp",
+      "alt": "커다란 톱니바퀴가 걸린 황동 마을에서 시계공과 만난 원정대",
+      "caption": "황동 마을에서 시계공의 이야기를 듣습니다. 여관에서 쉬거나 교대 훈련으로 다음 전투를 준비할 수 있습니다."
+    },
+    {
+      "src": "games/roulette-vanguard/star-eater.webp",
+      "alt": "별추 정거장의 무너진 궤도에 나타난 항성 포식자",
+      "caption": "검은 태양 한가운데서 눈꺼풀이 열립니다. 짝수 반격 직전에 표식을 남겨 후열을 지키세요."
+    },
+    {
+      "src": "games/roulette-vanguard/tide-garden.webp",
+      "alt": "커다란 달과 연꽃이 비치는 해월 정원에서 만개한 해룡과 마주한 원정대",
+      "caption": "반격할 때마다 상처를 회복하는 만개한 해룡. 독이 남아 있는 동안은 재생이 멈춥니다."
     },
     {
       "src": "games/roulette-vanguard/expedition-map.webp",
-      "alt": "침수 서고와 가시숲 회랑의 적, 예상 반격 횟수, 보상을 비교하는 원정 지도",
-      "caption": "가시숲 회랑에서는 반격을 한 번 더 견뎌야 합니다. 대신 인장을 세 개 더 얻습니다."
+      "alt": "원정 지도에서 두 수호자의 전투 예측과 무장 해금 보상을 비교하는 화면",
+      "caption": "폭풍의 뇌조와 홍련 대장군이 서로 다른 길을 지킵니다. 여우불 산성 쪽에는 새 무장 두 종이 기다립니다."
+    },
+    {
+      "src": "games/roulette-vanguard/formations.webp",
+      "alt": "전투 준비에서 네 병사의 행동 순서와 첫 연계 전열 돌파를 확인하는 화면",
+      "caption": "일륜 방패병 뒤에 비취 창기병을 세웠습니다. 전열 돌파로 강화한 표식을 제비 궁수가 노립니다."
     },
     {
       "src": "games/roulette-vanguard/march.webp",
-      "alt": "성에서 가시숲 회랑까지 굽은 길을 따라 행군하는 네 명의 병사",
-      "caption": "가시숲으로 출발! 굽은 길 끝에서 가시숲 추적자가 기다립니다."
+      "alt": "네 병사가 굽은 길을 따라 여우불 산성으로 행군하는 장면",
+      "caption": "출전 순서가 정해지면 병사들이 깃발을 떠나 선택한 길을 따라갑니다."
     },
     {
-      "src": "games/roulette-vanguard/briar-battle.webp",
-      "alt": "가시숲 회랑에서 룩 가드와 장창병이 첫 연계인 전열 돌파를 발동한 순간",
-      "caption": "룩 가드에 이어 장창병이 파고듭니다. 첫 연계 ‘전열 돌파’로 표식 피해가 2만큼 늘어납니다."
+      "src": "games/roulette-vanguard/crimson-shogun.webp",
+      "alt": "불씨가 휘날리는 여우불 산성에서 거대한 무기를 든 홍련 대장군",
+      "caption": "성벽의 등불이 하나씩 꺼지고 마지막 불씨가 홍련 대장군의 투구에 옮겨붙습니다."
     },
     {
-      "src": "games/roulette-vanguard/shop.webp",
-      "alt": "가시숲의 길목 상단에서 제비깃 화살통과 가시 버클을 판매하는 상점",
-      "caption": "금화 일곱 닢으로 궁수의 화살을 한 발 늘릴까요, 검방병에게 가시 버클을 채워 줄까요?"
-    },
-    {
-      "src": "games/roulette-vanguard/formation.webp",
-      "alt": "장미 기수, 호박 근위병, 까치 궁수, 균사 약제사를 배치하고 까치 궁수의 능력치를 살피는 편성 화면",
-      "caption": "장미 기수가 남긴 표식을 까치 궁수가 노릴 수 있도록 병사를 끌어 순서를 바꿔 보세요."
-    },
-    {
-      "src": "games/roulette-vanguard/foundry.webp",
-      "alt": "잿불 주조소의 불길 속에서 네 병사를 막아선 용광로 골렘",
-      "caption": "불씨가 튀는 잿불 주조소에서 수호자 용광로 골렘이 깨어납니다."
-    },
-    {
-      "src": "games/roulette-vanguard/observatory.webp",
-      "alt": "유성 천문대의 거대한 망원경 앞에서 일식 관측자와 싸우는 원정대",
-      "caption": "일식 관측자의 체력이 절반 아래로 떨어지면 반격이 빨라집니다. 첫 연계로 기선을 잡으세요."
-    },
-    {
-      "src": "games/roulette-vanguard/command-roster.webp",
-      "alt": "지휘관 아홉 명 중 별빛 사수를 선택하고 열두 칸의 지휘 룰렛을 살펴보는 전투 준비 화면",
-      "caption": "아홉 지휘관 중 별빛 사수를 선택했습니다. 적에게 표식이 있으면 유성 사격의 위력이 2.5배로 오릅니다."
+      "src": "games/roulette-vanguard/foxfire-battle.webp",
+      "alt": "여우불 산성에서 전열 돌파에 이어 추격 사격이 적중하는 순간",
+      "caption": "창병이 남긴 표식을 화살이 꿰뚫습니다. 연계와 속성 반응이 이어지면 증원 신호가 찹니다."
     },
     {
       "src": "games/roulette-vanguard/reinforcement.webp",
-      "alt": "서리광산 전투에서 연계 신호로 열린 증원 룰렛과 강습 효과를 얻은 도끼병",
-      "caption": "연계 신호가 차면 증원 룰렛이 돌아갑니다. 이번에는 도끼병이 강습 효과를 받고 합류합니다."
+      "alt": "열두 칸의 증원 룰렛에서 숲길 궁수가 아홉 번째 칸에 뽑힌 장면",
+      "caption": "연계 신호가 차자 증원 룰렛이 열립니다. 아홉 번째 칸에서 뽑힌 숲길 궁수가 추가 타격을 지원합니다."
     },
     {
-      "src": "games/roulette-vanguard/command.webp",
-      "alt": "금색 칸에 쇠구슬이 멈춰 별빛 사수의 유성 사격이 선택된 지휘 룰렛",
-      "caption": "사슴왕의 남은 체력은 20. 전투당 한 번 돌릴 수 있는 지휘 룰렛이 금색 칸에 멈춥니다."
+      "src": "games/roulette-vanguard/foxfire-finale.webp",
+      "alt": "붉은 보름달 아래에서 홍련 대장군에게 마지막 일격을 가하는 원정대",
+      "caption": "엄호가 없는 순간을 노리는 홍련 대장군. 반격을 견딘 원정대가 마지막 일격을 가합니다."
     },
     {
-      "src": "games/roulette-vanguard/frost-warden.webp",
-      "alt": "서리광산의 백정석 사슴왕에게 유성 사격이 쏟아지며 마무리 20이 표시된 전투 화면",
-      "caption": "유성 사격이 쏟아집니다. 남은 체력 20을 한 번에 깎아 백정석 사슴왕을 쓰러뜨렸습니다."
+      "src": "games/roulette-vanguard/battle-rewards.webp",
+      "alt": "전투 결산에서 발동한 연계를 돌아보고 다음 작전 카드를 선택하는 화면",
+      "caption": "독성 약병, 선봉의 추위, 복수의 맹세. 다음 전투에 가져갈 작전을 한 장 고르세요."
+    },
+    {
+      "src": "games/roulette-vanguard/guardian-return.webp",
+      "alt": "항성 포식자를 쓰러뜨린 뒤 유성추와 흑철 갑주를 해금한 귀환 기록",
+      "caption": "별추 정거장에서 얻은 유성추와 흑철 갑주가 성에 남습니다. 다음 원정에서는 다른 별 칸을 열어 보세요."
     }
   ],
   "about": [
@@ -125,12 +140,12 @@
   "videos": [
     {
       "url": "games/roulette-vanguard/vanguard-gameplay.mp4",
-      "title": "소집부터 지휘 룰렛까지 · 30초 플레이",
+      "title": "쌍성 무장과 여우불 산성 원정 · 40초 플레이",
       "poster": "games/roulette-vanguard/vanguard-gameplay.webp"
     },
     {
       "url": "games/roulette-vanguard/vanguard-opening.mp4",
-      "title": "Roulette Vanguard · 오프닝 타이틀",
+      "title": "Roulette Vanguard · 움직이는 타이틀",
       "poster": "games/roulette-vanguard/vanguard-title.webp"
     }
   ]

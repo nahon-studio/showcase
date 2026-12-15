@@ -8,12 +8,12 @@
   "featured": false,
   "visible": true,
   "demo": false,
-  "banner": "games/secret-of-the-seven-lies/banner.webp",
-  "bannerAlt": "속삭이는 숲의 나무다리 북쪽에서 검사가 푸른 검기를 휘두르고 보랏빛 소환진이 빛나는 장면",
+  "banner": "games/secret-of-the-seven-lies/dawn-banner.webp",
+  "bannerAlt": "초승달 아래 금이 간 종이 매달린 돌탑에서 붉은 목도리를 두른 레인이 호수 너머의 성을 바라보는 새벽 풍경",
   "bannerTextPosition": "bottom-left",
   "bannerFocus": {
-    "x": 66,
-    "y": 47
+    "x": 78,
+    "y": 57
   },
   "platforms": [
     {
@@ -23,85 +23,110 @@
   ],
   "screenshots": [
     {
-      "src": "games/secret-of-the-seven-lies/01-character-creation.webp",
-      "alt": "일곱 직업 목록과 모험가의 외형을 고르는 캐릭터 생성 화면",
-      "caption": "일곱 직업 가운데 하나를 고르고 머리 모양과 색으로 모험가의 모습을 꾸밉니다."
+      "src": "games/secret-of-the-seven-lies/dawn-01.webp",
+      "alt": "초승달과 금이 간 종 아래 서 있는 레인 옆으로 영문 로고와 한국어 시작 메뉴가 보이는 타이틀 화면",
+      "caption": "동이 트기 전, 레인은 종탑에서 호수 건너편의 성을 바라봅니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/02-captain-vera.webp",
-      "alt": "이르벤 마을의 벚나무 아래에서 수비대장 베라가 레인에게 종소리를 묻는 대화 장면",
-      "caption": "“왔구나, 레인. 밤마다 울리는 종소리 들었지?” 수비대장 베라가 레인을 불러 세웁니다."
+      "src": "games/secret-of-the-seven-lies/dawn-02.webp",
+      "alt": "모험가 만들기에서 은발의 술사를 선택한 모습과 일곱 직업의 목록",
+      "caption": "검과 방패를 들까요, 지팡이를 짚을까요? 일곱 직업의 기술과 동작을 살펴보고 모험가의 모습을 정해 보세요."
     },
     {
-      "src": "games/secret-of-the-seven-lies/03-forest-battle.webp",
-      "alt": "속삭이는 숲에서 검사가 푸른 회전베기로 슬라임 무리를 베어 내는 장면",
-      "caption": "속삭이는 숲의 첫 사냥. 회전베기 한 번에 주변의 슬라임이 함께 쓰러집니다."
+      "src": "games/secret-of-the-seven-lies/dawn-03.webp",
+      "alt": "이르벤 마을 벚나무 옆에서 레인에게 말을 거는 수비대장 베라",
+      "caption": "“왔구나, 레인. 밤마다 울리는 종소리 들었지?”"
     },
     {
-      "src": "games/secret-of-the-seven-lies/04-bell-tower.webp",
-      "alt": "무너진 종탑의 어두운 석실에서 보스 체력바 아래 검사가 종지기 망령과 맞서는 장면",
-      "caption": "숲 끝의 무너진 종탑. 밤마다 울리던 종소리의 주인이 기다리고 있습니다."
+      "src": "games/secret-of-the-seven-lies/dawn-04.webp",
+      "alt": "속삭이는 숲의 나무다리 남쪽에서 푸른 원을 그리며 적을 베는 검사",
+      "caption": "숲속에서 들려오는 발소리. 적이 바짝 다가오는 순간을 노려 검을 크게 휘두릅니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/05-equipment.webp",
-      "alt": "착용 모습과 장착 슬롯, 교체 후보와 능력치 비교가 함께 보이는 장비 메뉴",
-      "caption": "장비를 바꾸면 캐릭터의 모습도 바로 달라집니다. 교체 후보의 능력치를 지금 장비와 비교해 고르세요."
+      "src": "games/secret-of-the-seven-lies/dawn-05.webp",
+      "alt": "벨모아 부두에서 바다 쪽으로 뻗은 나무 잔교를 따라 걷는 레인",
+      "caption": "벨모아에 닿았습니다. 파도 소리를 따라 부두 끝까지 걸어가 보세요."
     },
     {
-      "src": "games/secret-of-the-seven-lies/06-world-map.webp",
-      "alt": "화산섬과 설원, 사막과 단풍 숲 등 여러 섬과 항로가 그려진 세계 지도",
-      "caption": "일곱 왕국의 섬들을 잇는 세계 지도. 가 본 마을과 던전, 배가 다니는 항로를 한눈에 확인합니다."
+      "src": "games/secret-of-the-seven-lies/dawn-06.webp",
+      "alt": "신전 심층에서 가슴 한가운데 초록 눈을 뜬 청동 거상과 마주한 레인",
+      "caption": "청동 거상의 가슴이 열리면 눈을 조심하세요. 시선이 머무는 곳으로 광선이 날아옵니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/07-dune-sandstorm.webp",
-      "alt": "모래폭풍이 부는 모래 바다에서 모험가 등급이 오르는 순간의 검사",
-      "caption": "모래 바다에 모래폭풍이 붑니다. 의뢰와 사냥을 쌓으면 모험가 등급이 올라 보상을 받습니다."
+      "src": "games/secret-of-the-seven-lies/dawn-07.webp",
+      "alt": "붉은색과 보라색 대형 버섯 사이로 등이 켜진 균사의 숲",
+      "caption": "균사의 숲에서는 버섯이 나무보다 높이 자랍니다. 등불이 드문드문 밝히는 길을 따라가세요."
     },
     {
-      "src": "games/secret-of-the-seven-lies/08-frost-pass-blizzard.webp",
-      "alt": "눈보라가 몰아치는 서리 고개의 하얀 숲길",
-      "caption": "서리 고개에는 시간과 날씨가 바뀌며 눈보라가 몰아칩니다."
+      "src": "games/secret-of-the-seven-lies/dawn-08.webp",
+      "alt": "주황빛 낙엽으로 덮인 노을 절벽에서 적을 공격하는 레인",
+      "caption": "낙엽이 쌓인 노을 절벽에서 길목을 지키는 적과 맞붙습니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/09-fungal-wood.webp",
-      "alt": "청록색과 붉은색, 보라색 거대 버섯이 자란 균사의 숲 입구",
-      "caption": "“숲이 꾸는 꿈”, 균사의 숲. 거대 버섯 사이로 등불이 켜진 길이 이어집니다."
+      "src": "games/secret-of-the-seven-lies/dawn-09.webp",
+      "alt": "세 일터의 상징과 일곱 종의 문양이 마룻바닥에 새겨진 주조소",
+      "caption": "이르벤 광장 남서쪽에서 루오를 만나세요. 세 일터를 잇는 일곱 종의 주조소로 안내해 줍니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/10-coral-shoals.webp",
-      "alt": "푸른 바다 사이로 모래톱 길이 굽이치는 산호 여울",
-      "caption": "푸른 바다 사이로 모래톱 길이 굽이치는 산호 여울. 모래톱을 따라 바다를 건너갑니다."
+      "src": "games/secret-of-the-seven-lies/dawn-10.webp",
+      "alt": "자정 유리로 만드는 자오선 관의 착용 모습과 세트 효과가 표시된 대장장이의 제작 화면",
+      "caption": "수호자를 이기면 대장장이 담의 도안이 늘어납니다. 재료를 쓰기 전에 완성품을 미리 착용해 보세요."
     },
     {
-      "src": "games/secret-of-the-seven-lies/11-dusk-cliffs.webp",
-      "alt": "주황빛 낙엽이 깔린 노을 절벽의 길",
-      "caption": "노을 절벽에는 단풍이 깔린 길이 굽이굽이 이어집니다."
+      "src": "games/secret-of-the-seven-lies/dawn-11.webp",
+      "alt": "묘목의 나루에서 불타는 나뭇가지를 펼친 수호자 오디와 검사",
+      "caption": "걸어가는 과수원 오디가 가지를 펼칩니다. 금실을 건너 맞은편 표식에 닿으면 빈틈이 생깁니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/12-bronze-colossus.webp",
-      "alt": "가슴의 아가리 속 초록 눈에서 광선을 쏘는 청동 거상과 그 앞의 검사",
-      "caption": "신전 심층의 청동 거상. 가슴이 찢어진 아가리 속 초록 눈이 광선을 내뿜습니다."
+      "src": "games/secret-of-the-seven-lies/dawn-12.webp",
+      "alt": "일곱 거짓말의 양면 각인 목록에서 리세의 종 ‘깨어 있는 노래’를 살펴보는 화면",
+      "caption": "기본 공격으로 네 박자를 모았다면 다음 행동을 고르세요. 스킬은 거짓을, 구르기는 진실을 울립니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/13-colossus-sweep.webp",
-      "alt": "척추뼈처럼 마디진 팔을 길게 휘두르는 청동 거상",
-      "caption": "마디마다 초록 빛이 새는 거상의 팔이 방 전체를 쓸어 버립니다. 바닥의 예고 범위를 보고 피하세요."
+      "src": "games/secret-of-the-seven-lies/dawn-13.webp",
+      "alt": "잔향의 갈래불 대검과 잎새 언월도의 능력치와 장비 착용 모습을 비교하는 화면",
+      "caption": "새 무기로 바꾸면 무엇이 달라질까요? 장비를 고르며 외형과 능력치 변화를 한눈에 비교합니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/14-hollow-star.webp",
-      "alt": "갈고리 발톱에 둘러싸인 눈 하나가 보랏빛 탄환을 사방으로 쏟아붓는 공허의 별",
-      "caption": "공허의 심장에 웅크린 공허의 별. 이빨 고리 속 큰 눈이 보랏빛 탄막을 쏟아붓습니다."
+      "src": "games/secret-of-the-seven-lies/dawn-14.webp",
+      "alt": "동행록에서 카일의 여정과 눈길의 경로를 살펴보는 화면",
+      "caption": "광장 남동쪽 모닥불에서 동행록을 펼치세요. 함께 길을 걸은 동료와는 전투 중 협력기도 쓸 수 있습니다."
     },
     {
-      "src": "games/secret-of-the-seven-lies/15-first-lie.webp",
-      "alt": "왕관의 방에서 꿰맨 웃음의 가면 보스가 보랏빛 창을 부채꼴로 쏘는 장면",
-      "caption": "왕관의 방에서 기다리는 첫 번째 거짓말. 꿰맨 웃음의 가면 아래에서 창이 쏟아집니다."
+      "src": "games/secret-of-the-seven-lies/dawn-15.webp",
+      "alt": "화실 마을 에셀의 깃발 아래 무지갯빛 바닥에 나란히 선 다섯 일행",
+      "caption": "에셀의 축제날, 다섯 사람의 발밑에서 색색의 불빛이 반짝입니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/dawn-16.webp",
+      "alt": "미완의 화실에서 커다란 두 손을 펼친 빛바랜 화가 세피아와 바닥의 색깔 발판",
+      "caption": "빛바랜 화가 세피아가 다음 색을 부릅니다. 숫자와 색을 확인하고 발판을 차례로 밟으세요."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/dawn-17.webp",
+      "alt": "눈이 내리는 명부 마을 리메에서 명부지기 이네스와 이야기를 나누는 일행",
+      "caption": "눈 덮인 리메에서 명부지기 이네스가 조심스럽게 말을 꺼냅니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/dawn-18.webp",
+      "alt": "서리늑대의 굴에서 동료들과 함께 하울라를 공격하며 푸른 검기를 날리는 레인",
+      "caption": "서리늑대 하울라를 향해 동료들의 공격이 이어지고, 레인의 검 끝에서 파도가 일어납니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/dawn-19.webp",
+      "alt": "여러 섬의 설원과 숲, 사막과 항로를 한눈에 볼 수 있는 세계 지도",
+      "caption": "다음 행선지를 골라 보세요. 지나온 마을과 던전, 바다를 건너는 길이 지도에 남습니다."
+    },
+    {
+      "src": "games/secret-of-the-seven-lies/dawn-20.webp",
+      "alt": "주황빛 비행선이 설원과 초록 섬 사이를 가로지르는 여덟 번째 종의 배 화면",
+      "caption": "마지막 종이 울린 뒤에도 길은 이어집니다. 비행선을 직접 몰고 하늘에 숨은 여섯 섬을 찾아보세요."
     }
   ],
   "about": [
     "일곱 왕국이 잿빛 서약을 맺은 지 삼백 년. 이르벤 북쪽 숲에서 종소리가 들려옵니다. 소리가 나는 곳은 오래전에 무너진 종탑입니다. 견습생 레인은 수비대장 베라의 부름을 받고 마을을 나섭니다.",
     "검사는 방패로 타격을 견딘 뒤 적진에서 회전베기를 쓰고, 술사는 거리를 벌려 화염구를 날립니다. 일곱 직업 중 하나를 골라 싸우고, 보스가 다음 공격을 예고하면 바닥에 표시된 범위에서 벗어나세요.",
-    "항구도시 벨모아에서 배를 타면 눈 덮인 서리 고개에 닿습니다. 여덟 장의 이야기를 따라 각지의 주민을 만나고, 마을에 돌아올 때는 사냥에서 챙긴 재료를 대장간으로 가져가세요."
+    "항구도시 벨모아에서 배를 타면 눈 덮인 서리 고개에 닿습니다. 스물한 장의 이야기를 따라 각지의 주민을 만나고, 마을에 돌아올 때는 사냥에서 챙긴 재료를 대장간으로 가져가세요."
   ],
   "features": [
     "무기와 기술이 다른 일곱 직업, 새 장비를 입으면 모습까지 바뀌는 도트 캐릭터",
@@ -124,9 +149,10 @@
   ],
   "videos": [
     {
-      "url": "games/secret-of-the-seven-lies/gameplay.mp4",
-      "title": "플레이 하이라이트 · 이르벤에서 왕관의 방까지",
-      "poster": "games/secret-of-the-seven-lies/poster.webp"
+      "url": "games/secret-of-the-seven-lies/belfry-journey.mp4",
+      "title": "종탑의 새벽 · 플레이 영상",
+      "poster": "games/secret-of-the-seven-lies/dawn-poster.webp"
     }
-  ]
+  ],
+  "cover": "games/secret-of-the-seven-lies/dawn-card.webp"
 }

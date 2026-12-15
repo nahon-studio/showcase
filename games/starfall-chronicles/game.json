@@ -1,0 +1,137 @@
+{
+  "id": "starfall-chronicles",
+  "title": "STARFALL CHRONICLES",
+  "tagline": "호수 위에 문이 열리면, 두 번째 종을 찾아 떠나세요.",
+  "description": "검은 별이 떨어진 밤, 별여울의 두 종이 멎었습니다. 아홉 직업의 무기와 기술을 조합해 미궁을 탐험하고, 잠든 정령을 깨워 나만의 악단을 꾸리세요.",
+  "genre": "PIXEL ART · ACTION RPG",
+  "status": "in-development",
+  "featured": true,
+  "visible": true,
+  "demo": false,
+  "banner": "games/starfall-chronicles/banner-0180.webp",
+  "bannerTextPosition": "center-left",
+  "bannerFocus": {
+    "x": 81,
+    "y": 50
+  },
+  "bannerAlt": "초승달 아래 호수 한가운데 푸른 돌문이 빛나고, 망토를 두른 여행자와 고양이가 물가에서 문을 바라본다.",
+  "cover": "games/starfall-chronicles/cover-0180.webp",
+  "platforms": [
+    {
+      "type": "steam",
+      "url": ""
+    },
+    {
+      "type": "stove",
+      "url": ""
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "games/starfall-chronicles/01-moonlight-0180.webp",
+      "alt": "푸른빛을 띤 STARFALL CHRONICLES 로고 아래로 게임 시작 메뉴가 보이는 밤 호수",
+      "caption": "구름이 달을 스치고 물결에 빛이 번집니다. 게임을 시작하면 호수 위 돌문 너머로 별여울이 보입니다."
+    },
+    {
+      "src": "games/starfall-chronicles/02-starford-0180.webp",
+      "alt": "별여울의 샘 앞에 선 주인공과 마을 사람들, 고양이 보리와 과일 가게",
+      "caption": "마을에선 투구를 벗고 검을 내려놓습니다. 숲으로 가기 전에 샘 옆 고양이 보리에게 먼저 인사를 건네 보세요."
+    },
+    {
+      "src": "games/starfall-chronicles/03-wardrobe-0180.webp",
+      "alt": "밤깃 의상을 입은 아홉 직업과 리라를 든 별악사의 모습",
+      "caption": "같은 밤깃 무기도 누구의 손에 들리느냐에 따라 활이 되고, 종망치가 되고, 리라가 됩니다."
+    },
+    {
+      "src": "games/starfall-chronicles/04-moonblade-0180.webp",
+      "alt": "장착 탭에서 월륜무희가 빙벽 월륜을 착용한 모습과 무기별 능력치",
+      "caption": "오른손에 쥔 월륜과 왼손의 마력구를 따로 골라 보세요. 장비를 바꾸는 순간 옆에서 착용한 모습을 볼 수 있습니다."
+    },
+    {
+      "src": "games/starfall-chronicles/05-tide-0180.webp",
+      "alt": "파도 회랑에서 빙해 해파리의 방울 사이로 이동하는 월륜무희",
+      "caption": "방울 사이로 한 걸음. 날을 던지고 자리를 옮기면 돌아오는 월륜의 궤적도 바뀝니다."
+    },
+    {
+      "src": "games/starfall-chronicles/06-greenhouse-0180.webp",
+      "alt": "잎새 온실에서 불이 켜진 발판 네 개가 선으로 이어지고 정령 셋이 다가오는 장면",
+      "caption": "달맞이 정원의 잎새 온실에서는 정령들을 피해 발판을 하나씩 이어야 합니다."
+    },
+    {
+      "src": "games/starfall-chronicles/07-deer-0180.webp",
+      "alt": "보랏빛 꽃나무 아래 꿈을 먹는 사슴이 길게 뻗은 공격을 준비하는 모습",
+      "caption": "밤마다 우리 대신 꿈을 꾸는 사슴이 있습니다. 오늘은 누가 그 아이를 재워 줄까요?"
+    },
+    {
+      "src": "games/starfall-chronicles/08-labyrinth-0180.webp",
+      "alt": "지하 3층 황혼의 심장에서 방패기사가 붉은 공격 범위를 피하며 황혼의 파수자와 맞서는 모습",
+      "caption": "별잠의 미궁은 들어설 때마다 길이 바뀝니다. 이번 탐험에서 모은 유물 세 개를 들고 마지막 방에 도착했습니다."
+    },
+    {
+      "src": "games/starfall-chronicles/09-harbor-0180.webp",
+      "alt": "해 질 무렵 노을나루의 등대와 붉은 지붕, 바다 위로 지는 해",
+      "caption": "해가 산 너머로 지면 포구에 불을 밝힐 시간입니다. 등대 앞에서 나린의 이야기를 들어 보세요."
+    },
+    {
+      "src": "games/starfall-chronicles/10-lyre-0180.webp",
+      "alt": "유리 등대 꼭대기에서 별악사가 리라를 연주하며 백야나방에게 은하 합창을 쓰는 순간",
+      "caption": "별악사의 리라가 네 번 울립니다. 백야나방이 날개를 펴는 순간을 노려 은하 합창을 연주하세요."
+    },
+    {
+      "src": "games/starfall-chronicles/11-snow-0180.webp",
+      "alt": "눈솔역 승강장 앞 흰 여우 모루와 편지함, 창에 불이 켜진 열차",
+      "caption": "눈여우 모루가 앞발을 두 번 내밉니다. 별여울의 고양이 보리에게 답장을 받아 올 수 있을까요?"
+    },
+    {
+      "src": "games/starfall-chronicles/12-whale-0180.webp",
+      "alt": "흰잠고래가 떠 있는 별의 종착지에서 작은 열차 두 대가 서로 다른 선로를 가로지르는 모습",
+      "caption": "흰잠고래와의 싸움이 길어지면 하늘에도 선로가 생깁니다. 두 열차가 지날 틈을 찾으세요."
+    },
+    {
+      "src": "games/starfall-chronicles/13-brass-0180.webp",
+      "alt": "노을 대장간에서 황동 사자가 종장이를 향해 돌진을 준비하는 순간",
+      "caption": "종을 깨뜨릴까 봐 망치를 내려놓은 사자. 돌진을 피한 뒤 작은 울림부터 들려주세요."
+    },
+    {
+      "src": "games/starfall-chronicles/14-duet-0180.webp",
+      "alt": "두 마리의 악보에서 첫 소리에 불꼬리, 답가에 꿈나방을 배치한 여섯 단원의 편성 화면",
+      "caption": "기본 공격을 세 번 맞히면 불꼬리가 연주합니다. 5초 안에 기술을 맞히면 꿈나방이 답가로 주위 정령을 느리게 합니다."
+    },
+    {
+      "src": "games/starfall-chronicles/15-first-oar-0180.webp",
+      "alt": "밤의 노을나루에서 아이와 함께 등불이 떠 있는 부두 사이로 노를 젓는 모습",
+      "caption": "포구에 불이 돌아온 날, 처음 노를 잡는 아이와 작은 배에 오릅니다. 오늘은 저 등불까지 가 볼까요?"
+    }
+  ],
+  "about": [
+    "별여울의 아침은 늘 두 번의 종소리로 시작됐습니다. 동쪽 고목에서 맑은 종이 울리면, 마을 샘 아래에서 낮은 종이 대답했죠. 검은 별이 떨어진 다음 날 아침, 두 종이 모두 멎었습니다.",
+    "샘에서 날아오른 정령 넷을 쫓아 숲으로 들어가세요. 돌아올 때마다 마을에 작은 변화가 생깁니다. 어제는 어두웠던 부두에 등이 켜지고, 노를 잡아 본 적 없던 아이가 함께 배를 타자고 합니다.",
+    "별빛 유랑극장에서는 무대에서 만난 정령이 동료가 됩니다. 여섯 단원 중 둘을 골라 첫 소리와 답가를 맡겨 보세요. 단원과 어울리는 의상을 두 부위 입으면 숲과 미궁에서도 연주가 한층 강해집니다."
+  ],
+  "features": [
+    "아홉 직업의 외형과 무기, 체질, 기술을 골라 만드는 나만의 직업",
+    "무기와 보조 장비를 포함해 여섯 부위에 나눠 입는 장비 180종",
+    "지도가 바뀌는 별잠의 미궁과 세 갈래 길마다 다른 장치가 기다리는 달맞이 정원",
+    "여섯 정령으로 꾸리는 30가지 편성, 세 수호자에게 연달아 도전하는 마지막 합주"
+  ],
+  "developer": "NAHON Studio",
+  "releaseDate": "추후 공개",
+  "players": "싱글 플레이",
+  "languages": [
+    "한국어"
+  ],
+  "tags": [
+    "액션 RPG",
+    "픽셀 아트",
+    "판타지",
+    "직업 조합",
+    "던전 탐험"
+  ],
+  "videos": [
+    {
+      "url": "games/starfall-chronicles/starfall-0180.mp4",
+      "title": "호수의 문과 별빛 유랑극장",
+      "poster": "games/starfall-chronicles/poster-0180.webp"
+    }
+  ]
+}

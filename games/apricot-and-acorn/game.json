@@ -14,13 +14,13 @@
     "rating": "12",
     "method": "self"
   },
-  "banner": "games/apricot-and-acorn/title-20261022.webp",
+  "banner": "games/apricot-and-acorn/title-20261216.webp",
   "bannerTextPosition": "bottom-right",
   "bannerFocus": {
     "x": 50,
     "y": 0
   },
-  "bannerAlt": "Apricot And Acorn 영문 타이틀 로고와 밝은 농장·마을 풍경. 픽셀 캐릭터들이 농사, 낚시, 시장 방문과 동굴 탐험을 즐기는 게임 타이틀 이미지.",
+  "bannerAlt": "Apricot And Acorn 로고 아래로 살구를 따는 농부와 텃밭에 물을 주는 이웃, 강가에서 낚시하는 아이가 보인다.",
   "platforms": [
     {
       "type": "stove",
@@ -33,84 +33,84 @@
   ],
   "screenshots": [
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-01-title.webp",
-      "alt": "살구나무와 강변 마을을 배경으로 영문 게임 제목과 한국어 시작 메뉴가 보인다.",
+      "src": "games/apricot-and-acorn/gallery-20261216-01-title.webp",
+      "alt": "살구나무와 돌다리 위로 게임 제목이 보이고, 가운데 한국어 메뉴에서 새로 시작을 선택했다.",
       "caption": "Apricot And Acorn"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-02-watering.webp",
-      "alt": "돌길 옆 텃밭에 꽃과 작물이 줄지어 자라고, 주인공이 물뿌리개를 들고 있다.",
-      "caption": "작물이 자라는 농장"
+      "src": "games/apricot-and-acorn/gallery-20261216-02-watering.webp",
+      "alt": "살구와 도토리의 주인공이 순무와 꽃을 심은 밭에서 물뿌리개를 들고 있다.",
+      "caption": "아침 텃밭에 물 주기"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-03-travel-party.webp",
-      "alt": "물레방아 옆 나무다리 위를 주인공과 동료들이 함께 지나간다.",
-      "caption": "동료와 건너는 강변 마을"
+      "src": "games/apricot-and-acorn/gallery-20261216-03-travel-party.webp",
+      "alt": "물레방아가 돌아가는 강변 마을에서 두 동료가 주인공을 뒤따라 나무다리를 건넌다.",
+      "caption": "모라와 올린이 함께 건너는 다리"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-04-animals.webp",
-      "alt": "축사와 연못 사이에 소와 양, 닭이 모여 있고 주인공이 모이를 들고 있다.",
-      "caption": "축사 앞에서 만난 가축들"
+      "src": "games/apricot-and-acorn/gallery-20261216-04-windmill.webp",
+      "alt": "붉은 나무 사이로 난 길을 따라 풍차를 지나면 짚단을 쌓아 둔 밭이 보인다.",
+      "caption": "단풍 사이로 난 길"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-05-coast.webp",
-      "alt": "조개가 놓인 모래사장에서 나무 부두가 바다로 길게 이어진다.",
-      "caption": "해안 마을의 부두"
+      "src": "games/apricot-and-acorn/gallery-20261216-05-animals.webp",
+      "alt": "축사 옆 연못가에서 주인공이 소와 양, 닭을 돌본다.",
+      "caption": "축사에 모이를 들고"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-06-autumn-windmill.webp",
-      "alt": "붉고 노란 나무 사이로 풍차와 마을 길이 보인다.",
-      "caption": "바람 부는 구릉 마을"
+      "src": "games/apricot-and-acorn/gallery-20261216-06-coast.webp",
+      "alt": "조개가 흩어진 모래사장과 푸른 바다가 만나는 부두 옆에 작은 배가 정박해 있다.",
+      "caption": "해안 마을의 나무 부두"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-07-cave-combat.webp",
-      "alt": "푸른 광맥과 보물 상자가 있는 폐광 안에서 검의 궤적이 적을 가로지른다.",
-      "caption": "폐광에서 휘두르는 한 칼"
-    },
-    {
-      "src": "games/apricot-and-acorn/gallery-20261127-08-snow.webp",
-      "alt": "눈 덮인 지붕과 전나무 사이로 주민과 주인공이 오가는 길이 보인다.",
+      "src": "games/apricot-and-acorn/gallery-20261216-07-snow.webp",
+      "alt": "주인공이 눈 덮인 전나무와 마을 회관 사이를 지나간다.",
       "caption": "눈 내리는 북쪽 마을"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-09-berry-trail.webp",
-      "alt": "산딸기 덤불 옆에 선 주인공 너머로 숲속 주민과 목장의 동물들이 보인다.",
-      "caption": "숲길의 산딸기"
+      "src": "games/apricot-and-acorn/gallery-20261216-08-berry-trail.webp",
+      "alt": "사슴과 양이 보이는 숲 마을에서 주인공이 산딸기 덤불 앞에 서 있다.",
+      "caption": "숲속 목장의 산딸기"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-10-secret-cistern.webp",
-      "alt": "어두운 저수장 안에서 주인공이 수로의 물레바퀴와 갈라지는 길을 살펴본다.",
-      "caption": "옛 저수장의 수로"
+      "src": "games/apricot-and-acorn/gallery-20261216-09-intake.webp",
+      "alt": "경사진 바위 통로 끝에 물레바퀴가 보이고 초록빛 생물이 길을 지키고 있다.",
+      "caption": "옛 취수장으로 이어지는 길"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-11-inn-supper.webp",
-      "alt": "해 질 무렵 목조 여관의 식탁 위에 메모가 놓여 있고, 주인공과 타비가 보인다.",
-      "caption": "하루 끝에 들른 여관"
+      "src": "games/apricot-and-acorn/gallery-20261216-10-cave-combat.webp",
+      "alt": "보랏빛 광맥과 박쥐가 보이는 갱도에서 주인공이 검을 휘둘러 가시 달린 적을 상대한다.",
+      "caption": "폐광 4층의 전투"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-12-inventory.webp",
-      "alt": "선택한 검의 능력치와 장착 동작이 가방의 아이템 목록 옆에 표시된다.",
-      "caption": "가방과 퀵슬롯"
+      "src": "games/apricot-and-acorn/gallery-20261216-11-inn.webp",
+      "alt": "나무로 지은 여관에서 주인공이 조리법이 적힌 식탁을 지나 타비에게 다가간다.",
+      "caption": "타비의 여관에서"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-13-fishing.webp",
-      "alt": "강변에서 낚싯대를 든 주인공 아래로 줄의 장력과 포획 진행도가 표시된다.",
-      "caption": "낚싯줄 장력 맞추기"
+      "src": "games/apricot-and-acorn/gallery-20261216-12-inventory.webp",
+      "alt": "가방에 든 결정 검날을 선택해 공격력 변화와 장착 버튼을 확인한다.",
+      "caption": "가방에서 장비 살펴보기"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-14-home-decoration.webp",
-      "alt": "가구 목록 옆에 방의 바닥과 배치한 침대, 탁자가 함께 보인다.",
-      "caption": "가구로 꾸미는 내 방"
+      "src": "games/apricot-and-acorn/gallery-20261216-13-fishing.webp",
+      "alt": "물레방아 아래에서 낚싯줄 장력을 초록색 구간에 맞추며 물고기를 낚고 있다.",
+      "caption": "강변에서 낚싯줄 감기"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-15-neighbors.webp",
-      "alt": "모라의 인물 정보와 의뢰 진행 상황을 나란히 살펴보는 화면이다.",
-      "caption": "주민과 맺는 협약"
+      "src": "games/apricot-and-acorn/gallery-20261216-14-home.webp",
+      "alt": "가구 목록에서 고른 테이블이 방 안 어디에 놓일지 미리 살펴본다.",
+      "caption": "집 안에 가구 놓기"
     },
     {
-      "src": "games/apricot-and-acorn/gallery-20261127-16-weather-kite.webp",
-      "alt": "파란 하늘에 떠 있는 연으로 바람과 햇살, 물방울을 모으는 미니게임이다.",
-      "caption": "연으로 날씨 모으기"
+      "src": "games/apricot-and-acorn/gallery-20261216-15-duru.webp",
+      "alt": "두루의 등에 심은 네 식물과 모은 바람, 이슬, 햇빛의 양을 확인한다.",
+      "caption": "두루의 이동 정원"
+    },
+    {
+      "src": "games/apricot-and-acorn/gallery-20261216-16-kite.webp",
+      "alt": "연을 조종해 햇빛과 바람, 빗방울을 모으는 미니게임 화면이다.",
+      "caption": "연을 띄워 날씨 모으기"
     }
   ],
   "about": [
@@ -151,6 +151,12 @@
     "꾸미기",
     "싱글 플레이"
   ],
-  "videos": [],
-  "cover": "games/apricot-and-acorn/title-20261022.webp"
+  "videos": [
+    {
+      "title": "살구와 도토리 · 오프닝과 게임플레이",
+      "url": "games/apricot-and-acorn/apricot-opening-20261216.mp4",
+      "poster": "games/apricot-and-acorn/title-20261216.webp"
+    }
+  ],
+  "cover": "games/apricot-and-acorn/title-20261216.webp"
 }

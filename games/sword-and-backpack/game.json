@@ -13,14 +13,14 @@
     "rating": "12",
     "method": "self"
   },
-  "banner": "games/sword-and-backpack/banner-title.webp",
+  "banner": "games/sword-and-backpack/banner-20261216.webp",
   "bannerTextPosition": "top-left",
   "bannerFocus": {
     "x": 65,
-    "y": 50
+    "y": 72
   },
-  "bannerAlt": "푸른 폭포와 거대한 천문 장치가 있는 밤의 수몰 유적. 네 명의 픽셀 모험가가 횃불이 켜진 돌계단을 오르는 게임의 야간 타이틀 일러스트.",
-  "cover": "games/sword-and-backpack/cover-title.webp",
+  "bannerAlt": "물레방아가 돌아가는 강변 마을. 햇살이 비치는 돌다리를 건너 이솔과 세 동료가 길을 나선다.",
+  "cover": "games/sword-and-backpack/cover-20261216.webp",
   "platforms": [
     {
       "type": "stove",
@@ -33,84 +33,84 @@
   ],
   "screenshots": [
     {
-      "src": "games/sword-and-backpack/gallery-20261127-01.webp",
+      "src": "games/sword-and-backpack/gallery-20261216-01.webp",
       "caption": "소드 앤 백팩",
-      "alt": "횃불이 켜진 밤의 천문 유적을 배경으로 소드 앤 백팩 로고와 한국어 시작 메뉴가 보인다."
+      "alt": "강변 마을의 물레방아와 다리 앞에 이솔 일행이 서 있다. 왼쪽에는 소드 앤 백팩 로고와 한국어 시작 메뉴가 보인다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-02.webp",
+      "src": "games/sword-and-backpack/gallery-20261216-02.webp",
       "caption": "여울등 마을의 돌다리",
-      "alt": "붉은 지붕과 나무집 사이로 강이 굽어 흐르고, 이솔과 동료들이 등불을 띄운 물 위의 돌다리를 건넌다."
+      "alt": "붉은 지붕과 나무집 사이로 등불이 떠가는 강을 따라 이솔과 세 동료가 돌다리를 건넌다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-03.webp",
-      "caption": "초원의 파티 전투",
-      "alt": "이솔의 검이 금빛 호를 그린다. 흩어진 마물과 동료들 사이로 투사체가 날아오는 실시간 전투 화면."
+      "src": "games/sword-and-backpack/gallery-20261216-03.webp",
+      "caption": "초원에서의 협공",
+      "alt": "마물들이 모여든 가을 초원에서 검을 휘두르는 이솔과 곁에서 싸우는 동료들."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-04.webp",
+      "src": "games/sword-and-backpack/gallery-20261216-04.webp",
       "caption": "안개솔 숲길",
-      "alt": "커다란 나무뿌리 사이로 일행이 걷는다. 뒤편에는 숲의 강을 건너는 나무다리와 돌 수로가 보인다."
+      "alt": "나무다리와 수로가 만나는 숲에서 일행이 단풍나무와 커다란 고목 사이를 지난다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-05.webp",
-      "caption": "대장간의 하루",
-      "alt": "벽돌 화덕에 불이 타고 있는 대장간. 이솔과 동료들이 모루와 진열대 사이에서 대장장이를 만난다."
+      "src": "games/sword-and-backpack/gallery-20261216-05.webp",
+      "caption": "닻을 삼킨 고래 무르",
+      "alt": "바닷가 모래밭에서 무르가 두 줄로 길게 뻗는 공격을 예고한다. 일행은 양옆으로 흩어져 있다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-06.webp",
-      "caption": "서리등 고개의 수호자",
-      "alt": "눈 덮인 고개의 돌기둥 사이에서 파티가 푸른 수호자와 대치한다. 바닥에 다음 공격 범위가 그려져 있다."
-    },
-    {
-      "src": "games/sword-and-backpack/gallery-20261127-07.webp",
-      "caption": "유리갈대 습지의 널다리",
-      "alt": "갈대가 자란 물웅덩이 사이로 흙길이 갈라진다. 동료들이 이솔의 뒤를 따라 짧은 나무다리로 향한다."
-    },
-    {
-      "src": "games/sword-and-backpack/gallery-20261127-08.webp",
-      "caption": "돌아오는 뜰의 밭",
-      "alt": "해 질 무렵 일행이 집 앞 텃밭에 서 있다. 여러 줄의 밭에 서로 다른 색의 작물이 자란다."
-    },
-    {
-      "src": "games/sword-and-backpack/gallery-20261127-09.webp",
+      "src": "games/sword-and-backpack/gallery-20261216-06.webp",
       "caption": "잠든 천문당",
-      "alt": "어두운 돌기둥과 수로 사이에서 금속 고리로 이루어진 천문 장치가 빛난다. 일행이 장치를 향해 다가간다."
+      "alt": "돌기둥과 물길 사이에서 빛나는 천체 모형 주위를 일행이 탐색한다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-10.webp",
-      "caption": "사막의 거대 수호자",
-      "alt": "모래바닥에 흩어진 거대한 뼈와 선인장 사이에서 파티가 수호자와 주변 마물들을 상대한다."
+      "src": "games/sword-and-backpack/gallery-20261216-07.webp",
+      "caption": "모래바람 속의 전투",
+      "alt": "붉은 협곡 아래 커다란 뼈가 묻힌 모래밭에서 파티가 모여든 마물들과 맞선다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-11.webp",
+      "src": "games/sword-and-backpack/gallery-20261216-08.webp",
+      "caption": "돌아오는 뜰의 수확철",
+      "alt": "저녁 불을 밝힌 밭에 호박과 뿌리채소가 익어 가고 일행이 밭고랑에 모여 있다."
+    },
+    {
+      "src": "games/sword-and-backpack/gallery-20261216-09.webp",
+      "caption": "밤샘 파수리 헤임",
+      "alt": "눈 내리는 벌판에서 날개를 펼친 헤임 둘레로 둥근 공격 범위가 나타난다."
+    },
+    {
+      "src": "games/sword-and-backpack/gallery-20261216-10.webp",
       "caption": "비 내리는 공방 습지",
-      "alt": "비 내리는 습지의 푸른 발광 식물 사이로 일행이 지나간다. 물가 양쪽에 소용돌이 무늬의 생물이 보인다."
+      "alt": "비가 쏟아지는 습지에서 푸르게 빛나는 식물과 나선 무늬 생물 사이를 지나가는 이솔 일행."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-12.webp",
-      "caption": "가방과 장비",
-      "alt": "가방에서 별비단 외투를 선택해 장착 상태와 방어·생명력 효과, 획득 정보를 살펴보는 화면."
+      "src": "games/sword-and-backpack/gallery-20261216-11.webp",
+      "caption": "서리등 고개의 수호자",
+      "alt": "설산의 돌기둥 아래서 서로 다른 적들의 공격 범위가 겹친다. 이솔과 동료들이 수호자를 상대한다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-13.webp",
-      "caption": "고향의 계곡 지도",
-      "alt": "능선과 강이 그려진 지역 지도에 여울등 마을에서 안개솔 숲길로 향하는 경로가 표시된다."
+      "src": "games/sword-and-backpack/gallery-20261216-12.webp",
+      "caption": "물매듭 작살창과 진주 잠수복",
+      "alt": "가방의 장비 탭에서 물매듭 작살창의 능력과 진주 잠수복을 함께 착용할 때의 효과를 살펴본다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-14.webp",
-      "caption": "동료 편성",
-      "alt": "동료 목록에서 모라를 선택해 픽셀 초상과 전투 역할, 능력치를 확인하는 화면."
+      "src": "games/sword-and-backpack/gallery-20261216-13.webp",
+      "caption": "여덟 대륙의 항해도",
+      "alt": "세계 지도에 여덟 대륙의 지형과 이름, 현재 위치와 다음 항로를 여는 조건이 표시된다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-15.webp",
-      "caption": "제작과 요리",
-      "alt": "제작대의 조리법 목록에 필요한 재료와 비용이 표시되고, 각 항목에서 제작 여부를 확인할 수 있다."
+      "src": "games/sword-and-backpack/gallery-20261216-14.webp",
+      "caption": "약초사 모라와 동료 편성",
+      "alt": "동료 목록에서 모라를 선택해 초상과 전투 역할, 능력치를 살펴본다."
     },
     {
-      "src": "games/sword-and-backpack/gallery-20261127-16.webp",
+      "src": "games/sword-and-backpack/gallery-20261216-15.webp",
+      "caption": "제작대의 조리법",
+      "alt": "제작과 요리 메뉴에서 물품별 재료와 비용, 제작 가능 여부를 확인한다."
+    },
+    {
+      "src": "games/sword-and-backpack/gallery-20261216-16.webp",
       "caption": "두물나루 낚시",
-      "alt": "이솔이 나무 발판에서 낚싯대를 든 모습 옆에 릴 감기 버튼과 타이밍 막대가 표시된다."
+      "alt": "물가의 나무 발판에서 이솔이 낚싯줄을 당긴다. 오른쪽에 릴을 감는 타이밍을 알려 주는 막대가 보인다."
     }
   ],
   "about": [
@@ -149,5 +149,11 @@
     "픽셀 아트",
     "낚시와 재배"
   ],
-  "videos": []
+  "videos": [
+    {
+      "title": "소드 앤 백팩 · 여덟 대륙으로",
+      "url": "games/sword-and-backpack/journey-20261216.mp4",
+      "poster": "games/sword-and-backpack/cover-20261216.webp"
+    }
+  ]
 }

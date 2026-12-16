@@ -13,14 +13,14 @@
     "rating": "12",
     "method": "self"
   },
-  "banner": "games/outlaw-isles-rogue-tides/banner.webp",
+  "banner": "games/outlaw-isles-rogue-tides/banner-20261216.webp",
   "bannerTextPosition": "center-left",
   "bannerFocus": {
     "x": 70,
     "y": 50
   },
   "bannerAlt": "붉은 달 아래, 랜턴과 곡도를 든 여우 해적이 박쥐·수달·상어 선원과 함께 파도를 가르는 셀화풍 범선 일러스트.",
-  "cover": "games/outlaw-isles-rogue-tides/cover.webp",
+  "cover": "games/outlaw-isles-rogue-tides/cover-20261216.webp",
   "platforms": [
     {
       "type": "stove",
@@ -33,84 +33,84 @@
   ],
   "screenshots": [
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-19-title.webp",
-      "alt": "붉은 달과 범선, 동물 해적 일러스트 위로 영문 로고와 한국어 메뉴가 놓인 타이틀 화면.",
-      "caption": "새로운 항해 · Outlaw Isles: Rogue Tides의 한국어 타이틀 화면."
+      "src": "games/outlaw-isles-rogue-tides/screen-01-title-20261216.webp",
+      "alt": "붉은 달을 등진 범선과 동물 해적들 옆에 영문 로고와 한국어 메뉴가 보이는 게임 시작 화면.",
+      "caption": "새로운 항해를 시작하세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-23-companions.webp",
-      "alt": "사략선장 복장을 입은 여우 주인공을 토마와 미라가 따라오며 주민과 시설 사이를 이동하는 항구 화면.",
-      "caption": "동행대와의 모험 · 각자의 능력을 가진 동료와 섬을 탐험하세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-02-companions-20261216.webp",
+      "alt": "랜턴을 든 선장과 동료들이 붉은 천막과 야자수 사이의 항구 시장을 달린다.",
+      "caption": "동료와 함께 항구 시장을 가로지릅니다."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-02-sailing.webp",
-      "alt": "푸른 해역에서 선원이 탄 범선을 직접 조타하며 선체, 속력, 부표와 표류 화물을 확인하는 한국어 항해 화면.",
-      "caption": "직접 조타하는 항해 · 부표를 따라 이동하고 표류 물자와 바다의 위협에 대응하세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-03-sailing-20261216.webp",
+      "alt": "초승달 문양을 단 범선이 화물과 산호 사이로 흰 물살을 가르며 나아간다.",
+      "caption": "직접 키를 잡고 파도와 암초 사이로 항로를 찾으세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-03-snow.webp",
-      "alt": "눈 덮인 마을에서 주인공과 두 동료가 모닥불과 주민 곁을 지나는 한국어 화면.",
-      "caption": "낯선 해안과 대륙 · 숲·설원·사막·유적의 주민과 흔적을 찾아가세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-04-keeper-20261216.webp",
+      "alt": "설원에서 종을 품은 거대한 보스 빙하공 오르소와 마주 선 선장.",
+      "caption": "물에 잠긴 악보 · 설비의 선율을 찾아 빙하공 오르소와 맞섭니다."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-01-combat.webp",
-      "alt": "던전에서 사략선장 복장의 여우 주인공이 적에게 강공격을 적중시키며 피해 숫자와 베기 효과가 나타나는 한국어 화면.",
-      "caption": "던전과 전투 · 적의 공격 전조를 읽고 베기와 회피를 연결하세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-05-garden-20261216.webp",
+      "alt": "여러 작물이 익은 나무 화단과 허수아비, 벌통 곁에 모인 일행.",
+      "caption": "정원의 채소와 곡식을 길러 다음 항해를 준비하세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-15-desert.webp",
-      "alt": "유리비 지역의 황토색 해안에서 주인공, 주민, 채집 자원과 선착장에 정박한 배를 보여 주는 탐험 화면.",
-      "caption": "다른 대륙의 항구 · 유리비의 주민과 새로운 채집 자원을 만나세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-06-fishing-20261216.webp",
+      "alt": "모래사장에 선 선장이 낚싯대를 들어 올리고 바다 위 찌까지 낚싯줄이 이어진다.",
+      "caption": "입질이 오면 낚싯줄의 장력을 조절해 물고기를 낚으세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-14-fishing.webp",
-      "alt": "수몰림 군도의 해안에서 여우 해적이 낚싯대를 들고 줄 장력과 끌어올리기 상태를 확인하는 낚시 화면.",
-      "caption": "해안의 낚시 · 줄의 장력을 조절하며 물고기를 끌어올리세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-07-salt-20261216.webp",
+      "alt": "붉은 게와 푸른 생물이 돌아다니는 염전 옆을 달리는 선장.",
+      "caption": "소금밭 사이로 작은 괴물들이 몰려듭니다."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-04-farming.webp",
-      "alt": "항구의 밭과 자란 작물, 생활 시설 사이에 여우 주인공이 서 있는 한국어 농사 화면.",
-      "caption": "모험 사이의 생활 · 씨앗을 심고 수확해 다음 항해의 식량을 준비하세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-08-storm-20261216.webp",
+      "alt": "거센 비와 번개 속에서 해파리와 바다 괴물을 피해 항해하는 범선.",
+      "caption": "폭풍 속에서는 번개와 바다 괴물의 움직임을 함께 살피세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-16-woodcutting.webp",
-      "alt": "주인공이 도끼로 나무를 베며 작업 진행 막대와 타격 효과가 나타나는 실제 게임 화면.",
-      "caption": "직접 모으는 자원 · 도끼로 목재를 마련해 제작과 보급에 활용하세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-09-ward-20261216.webp",
+      "alt": "보랏빛 유적의 문양 위에서 선장이 망토를 두른 적들을 향해 낫을 휘두른다.",
+      "caption": "유적을 지키는 무리를 상대로 삭월 낫을 휘두릅니다."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-20-secret-entry.webp",
-      "alt": "주인공과 동료들이 해안의 바위 사이에 숨겨진 입구를 발견한 실제 게임 화면.",
-      "caption": "숨겨진 입구 · 해안의 낯선 흔적을 살펴 별도의 비밀구역을 찾아보세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-10-treasure-20261216.webp",
+      "alt": "등불을 든 선장이 어두운 돌방에서 환하게 빛나는 붉은 보물 상자를 발견한다.",
+      "caption": "어두운 석실에서 보물의 흔적을 찾으세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-21-secret-room.webp",
-      "alt": "동행대와 함께 뿌리 보관실에 들어가 석조 바닥, 등불, 조사할 유물과 출구를 확인하는 게임 화면.",
-      "caption": "비밀구역의 탐험 · 동료와 함께 유물을 조사하고 숲의 수호자에게 맞서세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-11-village-20261216.webp",
+      "alt": "저녁이 찾아온 바닷가 마을에 모닥불이 켜지고 탐험대가 선착장 옆을 지나간다.",
+      "caption": "해 질 무렵, 일행과 함께 해안 마을에 도착합니다."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-05-inventory.webp",
-      "alt": "한 장의 양피지 형태인 가방 화면에서 캐릭터와 장비 슬롯, 아이템 목록, 검색과 분류 기능을 확인하는 한국어 화면.",
-      "caption": "선장의 소지품 · 장비와 도구, 음식과 제작 재료를 분류하고 필요한 물건을 찾아보세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-12-equipment-20261216.webp",
+      "alt": "가방에서 삭월 낫을 선택한 모습과 장착 중인 복장, 무기 목록과 능력치 비교.",
+      "caption": "가방에서 무기와 방어구를 바꿔 보고 장착 효과를 비교하세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-08-dialogue.webp",
-      "alt": "수달 주민 노트의 초상화와 대사, 주민의 부탁과 소문을 선택하는 한국어 대화 화면.",
-      "caption": "주민의 이야기 · 일상의 안부와 의뢰, 선원들의 증언을 따라가세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-13-minstrel-20261216.webp",
+      "alt": "물에 잠긴 악보에서 악사 모루의 사연과 초연 보상인 해초 물결검과 선장복을 확인하는 화면.",
+      "caption": "네 악사의 이야기를 따라 초연과 앙코르에 도전하세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-22-local-map.webp",
-      "alt": "양피지 위에 불규칙한 해안선과 지형, 시설과 인물 표식을 함께 표시한 잿물항 지역 지도.",
-      "caption": "잿물항 지역 지도 · 해안선과 시설을 살피고 의뢰를 맡긴 오르타의 위치를 찾아보세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-14-dialogue-20261216.webp",
+      "alt": "항구에 있는 노트와 대화하며 선원들의 행방에 관한 단서를 듣는 화면.",
+      "caption": "노트의 이야기를 듣고 사라진 선원들의 자취를 추적하세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-06-shipyard.webp",
-      "alt": "조선소에서 돛과 어망의 현재 단계, 강화 전후 효과와 필요한 재료, 보유 수량을 비교하는 한국어 화면.",
-      "caption": "배의 성장 · 돛과 어망, 적재함과 선체를 보강해 다음 항해를 준비하세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-15-chart-20261216.webp",
+      "alt": "해안선과 시설, 목적지가 그려진 양피지 지역 지도.",
+      "caption": "지역 지도에 표시된 주민과 시설을 확인하고 목적지를 정하세요."
     },
     {
-      "src": "games/outlaw-isles-rogue-tides/screenshot-13-crew.webp",
-      "alt": "토마, 미라, 케스트의 초상화와 동행 상태, 전투 능력과 영입 의뢰를 보여 주는 동행대 관리 화면.",
-      "caption": "함께 걷는 동료 · 의뢰로 인연을 맺고 함께할 두 명의 동행대를 구성하세요."
+      "src": "games/outlaw-isles-rogue-tides/screen-16-shipyard-20261216.webp",
+      "alt": "선박 개조 화면에서 삼각 돛과 접이식 어망의 개조 비용과 효과를 비교한다.",
+      "caption": "항구에서 돛을 개조해 속도를 높이거나 어망을 달아 어획량을 늘리세요."
     }
   ],
   "about": [
@@ -150,5 +150,11 @@
     "미스터리",
     "멀티 엔딩"
   ],
-  "videos": []
+  "videos": [
+    {
+      "title": "무법자들의 섬 · 항해와 전투",
+      "url": "games/outlaw-isles-rogue-tides/outlaw-isles-20261216-ko.mp4",
+      "poster": "games/outlaw-isles-rogue-tides/poster-20261216.webp"
+    }
+  ]
 }

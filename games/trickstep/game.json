@@ -22,78 +22,78 @@
   "screenshots": [
     {
       "src": "games/trickstep/camp-menu.webp",
-      "caption": "네 무늬 야영지 · 원정 전날 밤",
-      "alt": "모닥불이 일렁이고 깃발이 바람에 펄럭인다. 병사가 방패를 두드리는 야영지 옆에 TrickStep 로고와 새 원정 메뉴가 보인다."
+      "caption": "네 무늬 야영지에서 맞는 저녁",
+      "alt": "카드 무늬 천막 사이에서 모닥불이 타오른다. 왼쪽 타이틀 메뉴에는 새 원정이 선택돼 있다."
     },
     {
-      "src": "games/trickstep/four-eights.webp",
-      "caption": "조커로 완성한 포카드, 434점",
-      "alt": "모렌 초소에서 스페이드와 클로버, 하트 8에 조커가 합류한다. 병사들이 돌진하며 포카드 6배와 434점이 뜬다."
+      "src": "games/trickstep/wyvern-fire.webp",
+      "caption": "왕릉 비룡의 화염 방사",
+      "alt": "비룡이 전열을 향해 불길을 뿜는다. 화면 위에는 왕관 파편을 부수면 막을 수 있는 공격이 표시된다."
     },
     {
-      "src": "games/trickstep/marsh-flush.webp",
-      "caption": "모렌 늪거북을 뚫는 플러시",
-      "alt": "등에 종을 짊어진 늪거북을 향해 병사들이 뛰어든다. 같은 무늬 카드 다섯 장이 펼쳐지며 플러시 201점이 뜬다."
+      "src": "games/trickstep/nine-joker.webp",
+      "caption": "9 세 장과 조커로 만든 포카드",
+      "alt": "모렌 초소에서 하트와 클로버, 스페이드 9에 조커가 합류한다. 포카드의 출격 점수가 361까지 오른다."
     },
     {
-      "src": "games/trickstep/vanguard.webp",
-      "caption": "누구에게 군기를 맡길까?",
-      "alt": "스무 병사의 무늬와 숫자가 펼쳐진 출정 준비 화면. 클로버 10을 든 외성 공병이 군기병으로 선택됐다."
+      "src": "games/trickstep/hunts.webp",
+      "caption": "라운 마장으로 갈까, 오르 시보탑으로 갈까?",
+      "alt": "기마대장 벨과 시계그리핀의 토벌 의뢰가 나란히 놓여 있다. 후열 적과 기술을 막는 조건, 받을 장비가 서로 다르다."
     },
     {
-      "src": "games/trickstep/scout-joker.webp",
-      "caption": "정찰한 턴에 행운을 만드는 주사위꾼",
-      "alt": "화약수와 보초병 옆에 주사위꾼이 장착돼 있다. 오른쪽에는 발동 조건과 기초점수 보너스가 표시된다."
+      "src": "games/trickstep/wire-shaft.webp",
+      "caption": "송암 전선갱을 가르는 전류",
+      "alt": "황동발 두더지와 굴도롱뇽 사이에 푸른 전류가 흐른다. 전열의 병사를 향해 불씨가 날아간다."
     },
     {
-      "src": "games/trickstep/scout-combo.webp",
-      "caption": "정찰 파쇄 방진대의 세 장 연계",
-      "alt": "군기병과 주사위꾼, 관측경, 균열창, 봉서가 나란히 놓였다. 아래에는 병사 스무 명의 카드와 장갑 파쇄 효과가 보인다."
+      "src": "games/trickstep/company.webp",
+      "caption": "스무 명 중 군기를 맡길 병사 한 명",
+      "alt": "출정 준비 화면에 병사들의 무늬와 숫자가 펼쳐진다. 오른쪽에는 선택한 군기병과 부대 정보가 보인다."
     },
     {
-      "src": "games/trickstep/wild-run.webp",
-      "caption": "조커로 이은 스트레이트, 330점",
-      "alt": "조커가 8 앞의 빈자리를 채워 잭까지 한 줄로 이어진다. 모렌 초소의 강을 배경으로 스트레이트 5배가 뜬다."
+      "src": "games/trickstep/moren-map.webp",
+      "caption": "모렌 나루에서 고르는 첫 길",
+      "alt": "양피지 지도에 모렌의 경유지와 진행 방향이 그려져 있다. 오른쪽에서 선택한 장소의 보상을 확인할 수 있다."
     },
     {
-      "src": "games/trickstep/canal-chart.webp",
-      "caption": "켈다 운하 · 병기창으로 가는 길",
-      "alt": "양피지 위에 병기창, 진입로, 모집소에서 수문으로 이어지는 길이 그려져 있다. 오른쪽에는 병기창의 강화와 장비 가격이 보인다."
+      "src": "games/trickstep/river-run.webp",
+      "caption": "한 장 더 뽑은 하트 9로 스트레이트",
+      "alt": "하트 9를 뽑아 5부터 9까지 잇는다. 모렌 초소에서 병사들이 돌격하고 적 후열에 번개가 떨어진다."
     },
     {
-      "src": "games/trickstep/waterwheel.webp",
-      "caption": "철갑가재의 집게가 닫히는 순간",
-      "alt": "설산 아래 켈다 철갑가재가 거대한 집게를 휘두른다. 물보라가 일고 신호수 리에가 수차의 행방을 알아챈다."
+      "src": "games/trickstep/marsh-bell.webp",
+      "caption": "플러시로 늪거북의 등갑을 공략하라",
+      "alt": "다이아몬드 다섯 장이 펼쳐지고, 부대가 등에 공명종을 단 모렌 늪거북을 향해 뛰어든다."
     },
     {
-      "src": "games/trickstep/frontier.webp",
-      "caption": "변경 작전청 · 여섯 지역의 작전",
-      "alt": "여섯 지역의 풍경이 담긴 작전 목록과 선택한 작전의 적 두 명, 목표와 보상이 표시된다."
+      "src": "games/trickstep/escort.webp",
+      "caption": "담포 선갑게를 가로막은 호위병",
+      "alt": "해체 중인 배 앞에서 선갑게가 돌진한다. 병사가 동료 앞에 나서자 집게 끝에서 물보라가 튄다."
     },
     {
-      "src": "games/trickstep/sluice-fire.webp",
-      "caption": "켈다 수문에서 터진 전열 폭발",
-      "alt": "원 페어로 129점을 올린 순간, 수문 4호기에서 켈다 쇠뇌병 쪽으로 불길이 번진다."
+      "src": "games/trickstep/cards.webp",
+      "caption": "보초병부터 야전 봉합까지, 보급품 선택",
+      "alt": "보초병, 담쟁이 방패, 야전 봉합, 모렌 급보 중 부대에 필요한 특수 카드를 고르는 화면이다."
     },
     {
-      "src": "games/trickstep/royal-supply.webp",
-      "caption": "보급에서 만난 국왕 대역과 국왕 칙령",
-      "alt": "보급 카드 네 장이 펼쳐졌다. 전설 조커 국왕 대역과 전설 스킬 국왕 칙령이 황금빛 테두리로 빛난다."
+      "src": "games/trickstep/kelda-wheel.webp",
+      "caption": "수차를 짊어진 켈다 철갑가재",
+      "alt": "설산의 돌다리를 배경으로 병사들이 철갑가재를 공격한다. 본체와 동력 수차의 체력이 따로 보인다."
     },
     {
-      "src": "games/trickstep/tomb-fire.webp",
-      "caption": "왕릉 비룡의 불길",
-      "alt": "동굴 안에서 비룡이 병사들을 향해 불을 내뿜는다. 기술관 테온이 비룡의 가슴에 박힌 쇳조각을 발견한다."
+      "src": "games/trickstep/preparation.webp",
+      "caption": "수문을 앞두고 선발대 편성",
+      "alt": "켈다 수문 전투 준비 화면에서 군기병을 확인하고 병사에게 선발 지원, 측면 배치, 후속 선봉 등의 임무를 지정한다."
     },
     {
-      "src": "games/trickstep/throne-room.webp",
-      "caption": "횃불이 켜진 아르덴 왕궁",
-      "alt": "왕관 문장이 걸린 홀에서 국왕 에른이 모습을 드러낸다. 왕과 마주 선 병사들 앞으로 불길이 치솟는다."
+      "src": "games/trickstep/clock-griffin.webp",
+      "caption": "시계그리핀의 금빛 날개",
+      "alt": "오르 시보탑 앞에서 시계그리핀이 시보 조율을 쓰자 양쪽에 황금빛 날개가 펼쳐진다."
     },
     {
-      "src": "games/trickstep/palace-storm.webp",
-      "caption": "왕궁의 두 적을 잇는 번개",
-      "alt": "6과 7, 8로 연속 3수를 완성했다. 푸른 번개가 국왕 에른과 궁정 기사를 잇고 두 적이 함께 피해를 입는다."
+      "src": "games/trickstep/palace-flush.webp",
+      "caption": "아르덴 왕궁에서 터진 플러시",
+      "alt": "다이아몬드 다섯 장을 모은 부대가 왕궁에서 연격을 이어 간다. 345점이 뜨고 적진에 번개가 내리친다."
     }
   ],
   "about": [
@@ -121,7 +121,7 @@
   "videos": [
     {
       "url": "games/trickstep/gameplay.mp4",
-      "title": "네 무늬 야영지에서 아르덴 왕궁까지 · 63초 원정",
+      "title": "네 무늬 야영지에서 아르덴 왕궁까지 · 66초 전투 영상",
       "poster": "games/trickstep/camp-menu.webp"
     }
   ]

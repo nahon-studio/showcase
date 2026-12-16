@@ -13,13 +13,13 @@
     "rating": "all",
     "method": "self"
   },
-  "banner": "games/my-ai-empire/banner.webp",
+  "banner": "games/my-ai-empire/banner-v0840.webp",
   "bannerTextPosition": "top-left",
   "bannerFocus": {
     "x": 65,
     "y": 50
   },
-  "bannerAlt": "남색 도시 야경과 지구본 아래, 따뜻한 사무실의 직원들과 서버실이 보이는 My AI Empire 공식 픽셀 아트",
+  "bannerAlt": "노을 지는 도시와 지구본 아래에서 AI 모델을 개발하는 직원들과 서버실을 그린 픽셀 아트",
   "platforms": [
     {
       "type": "steam",
@@ -28,84 +28,84 @@
   ],
   "screenshots": [
     {
-      "src": "games/my-ai-empire/screenshot-v0831-01-title.webp",
-      "alt": "지구본과 사무실이 그려진 나의 AI 제국 시작 화면",
+      "src": "games/my-ai-empire/screenshot-v0840-01-title.webp",
+      "alt": "도시의 야경과 지구본 아래에 불이 켜진 사무실이 보인다.",
       "caption": "나의 AI 제국 · 타이틀 화면"
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-02-headquarters.webp",
-      "alt": "창업자가 연구실과 운영실을 잇는 본사 복도에 서 있다.",
-      "caption": "본사 사무실 · 창업자가 연구실과 운영실을 잇는 본사 복도에 서 있다."
+      "src": "games/my-ai-empire/screenshot-v0840-02-headquarters.webp",
+      "alt": "창업자가 본사에서 잔액과 하루 손익을 확인한다.",
+      "caption": "창업자의 하루 · 창업자가 본사에서 잔액과 하루 손익을 확인한다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-03-research-floor.webp",
-      "alt": "연구원들의 책상과 통합 실험 장비 사이로 창업자가 찾아왔다.",
-      "caption": "모델 연구실 · 연구원들의 책상과 통합 실험 장비 사이로 창업자가 찾아왔다."
+      "src": "games/my-ai-empire/screenshot-v0840-03-lab.webp",
+      "alt": "개발팀이 일하는 연구실 옆에 모델 실험을 위한 장비가 놓여 있다.",
+      "caption": "모델 연구실 · 개발팀이 일하는 연구실 옆에 모델 실험을 위한 장비가 놓여 있다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-04-server-hall.webp",
-      "alt": "창업자의 양옆으로 서버 랙이 길게 늘어서 있다.",
-      "caption": "대형 서버실 · 창업자의 양옆으로 서버 랙이 길게 늘어서 있다."
+      "src": "games/my-ai-empire/screenshot-v0840-04-server-hall.webp",
+      "alt": "창업자가 청록색과 주황색 점등이 이어지는 GPU 랙 사이를 걷는다.",
+      "caption": "서버 증설 · 창업자가 청록색과 주황색 점등이 이어지는 GPU 랙 사이를 걷는다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-05-airport.webp",
-      "alt": "탑승교 옆에 여객기가 서 있고 아래로 체크인 구역이 보인다.",
-      "caption": "출장길의 공항 · 탑승교 옆에 여객기가 서 있고 아래로 체크인 구역이 보인다."
+      "src": "games/my-ai-empire/screenshot-v0840-05-airport.webp",
+      "alt": "탑승교로 진입하는 비행기 아래로 체크인 구역과 출발 대기실이 보인다.",
+      "caption": "해외 출장 · 탑승교로 진입하는 비행기 아래로 체크인 구역과 출발 대기실이 보인다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-06-flight.webp",
-      "alt": "창업자가 출장 항공편의 객실 좌석에 앉아 있다.",
-      "caption": "기내 좌석 · 창업자가 출장 항공편의 객실 좌석에 앉아 있다."
+      "src": "games/my-ai-empire/screenshot-v0840-06-supplier.webp",
+      "alt": "메모리 시제품을 둘러보고 HBM과 DRAM 가격을 협상할 수 있는 공급사 회의실을 찾았다.",
+      "caption": "메모리 공급사 · 메모리 시제품을 둘러보고 HBM과 DRAM 가격을 협상할 수 있는 공급사 회의실을 찾았다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-07-supplier.webp",
-      "alt": "메모리 샘플 전시장과 HBM 상담 데스크를 방문한 모습.",
-      "caption": "메모리 공급사 · 메모리 샘플 전시장과 HBM 상담 데스크를 방문한 모습."
+      "src": "games/my-ai-empire/screenshot-v0840-07-forum.webp",
+      "alt": "포럼 행사장 입구와 제품 시연 부스, 발표 무대를 둘러본다.",
+      "caption": "기술 포럼 · 포럼 행사장 입구와 제품 시연 부스, 발표 무대를 둘러본다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-08-forum.webp",
-      "alt": "포럼 행사장과 발표 무대 주변을 둘러보는 모습.",
-      "caption": "기술 포럼 · 포럼 행사장과 발표 무대 주변을 둘러보는 모습."
+      "src": "games/my-ai-empire/screenshot-v0840-08-proving-ground.webp",
+      "alt": "로봇 실험동 너머의 주행 코스에서 차량이 달리고 있다.",
+      "caption": "자율주행 시험장 · 로봇 실험동 너머의 주행 코스에서 차량이 달리고 있다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-09-test-track.webp",
-      "alt": "계측 차량이 다니는 주행 코스와 아래쪽 시험 설비.",
-      "caption": "자율주행 시험장 · 계측 차량이 다니는 주행 코스와 아래쪽 시험 설비."
+      "src": "games/my-ai-empire/screenshot-v0840-09-branch.webp",
+      "alt": "확장한 지사에서 영업과 연구를 맡은 동료들을 만난다.",
+      "caption": "지역 지사 · 확장한 지사에서 영업과 연구를 맡은 동료들을 만난다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-10-branch.webp",
-      "alt": "영업·운영·연구 업무 공간을 갖춘 지사의 내부.",
-      "caption": "확장한 지역 지사 · 영업·운영·연구 업무 공간을 갖춘 지사의 내부."
+      "src": "games/my-ai-empire/screenshot-v0840-10-lounge.webp",
+      "alt": "저녁이 된 사무실에서 휴게실을 찾아 동료와 잠시 쉬어 간다.",
+      "caption": "직원 휴게실 · 저녁이 된 사무실에서 휴게실을 찾아 동료와 잠시 쉬어 간다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-11-night-city.webp",
-      "alt": "밤이 된 본사 앞, 창업자가 가로등과 버스가 있는 거리로 나왔다.",
-      "caption": "야간 본사 앞 거리 · 밤이 된 본사 앞, 창업자가 가로등과 버스가 있는 거리로 나왔다."
+      "src": "games/my-ai-empire/screenshot-v0840-11-city.webp",
+      "alt": "하루를 마치고 가로등이 켜진 본사 밖으로 나왔다.",
+      "caption": "본사 앞 거리 · 하루를 마치고 가로등이 켜진 본사 밖으로 나왔다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-12-model-research.webp",
-      "alt": "여섯 모델 계열의 현재 세대와 다음 연구 비용을 비교한다.",
-      "caption": "AI 모델 연구 · 여섯 모델 계열의 현재 세대와 다음 연구 비용을 비교한다."
+      "src": "games/my-ai-empire/screenshot-v0840-12-models.webp",
+      "alt": "언어·이미지·영상·월드 모델과 피지컬 AI, 자율주행 연구를 비교한다.",
+      "caption": "여섯 가지 모델 · 언어·이미지·영상·월드 모델과 피지컬 AI, 자율주행 연구를 비교한다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-13-world-market.webp",
-      "alt": "세계지도에서 지역별 서비스 이용자와 매출을 살펴본다.",
-      "caption": "세계 시장 · 세계지도에서 지역별 서비스 이용자와 매출을 살펴본다."
+      "src": "games/my-ai-empire/screenshot-v0840-13-compute.webp",
+      "alt": "훈련과 서비스 추론에 들어가는 GPU 자원과 임대 비용을 확인한다.",
+      "caption": "연산 자원 · 훈련과 서비스 추론에 들어가는 GPU 자원과 임대 비용을 확인한다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-14-compute.webp",
-      "alt": "훈련과 추론이 쓰는 연산 자원, 외부 클라우드 비용을 확인한다.",
-      "caption": "연산 자원 · 훈련과 추론이 쓰는 연산 자원, 외부 클라우드 비용을 확인한다."
+      "src": "games/my-ai-empire/screenshot-v0840-14-markets.webp",
+      "alt": "국가·지역별 활성 사용자와 매출을 세계지도에서 살펴본다.",
+      "caption": "세계 시장 · 국가·지역별 활성 사용자와 매출을 세계지도에서 살펴본다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-15-inventory.webp",
-      "alt": "회사에 설치한 서버 랙, 연구용 워크스테이션, 직원 휴게 시설을 확인한다.",
-      "caption": "인벤토리 · 설치 장비 · 회사에 설치한 서버 랙, 연구용 워크스테이션, 직원 휴게 시설을 확인한다."
+      "src": "games/my-ai-empire/screenshot-v0840-15-cashflow.webp",
+      "alt": "반복 수입과 지출이 영업 순이익에 미치는 영향을 비교한다.",
+      "caption": "일일 손익 · 반복 수입과 지출이 영업 순이익에 미치는 영향을 비교한다."
     },
     {
-      "src": "games/my-ai-empire/screenshot-v0831-16-cashflow.webp",
-      "alt": "매일 반복되는 수익과 지출, 순이익의 변화를 한 그래프에서 비교한다.",
-      "caption": "일일 손익 · 매일 반복되는 수익과 지출, 순이익의 변화를 한 그래프에서 비교한다."
+      "src": "games/my-ai-empire/screenshot-v0840-16-challenge.webp",
+      "alt": "이동 도서관 과제에서 경쟁 모델과 겨룬 세 종목의 결과를 확인한다.",
+      "caption": "AI 챌린지 투어 · 이동 도서관 과제에서 경쟁 모델과 겨룬 세 종목의 결과를 확인한다."
     }
   ],
   "about": [
@@ -114,7 +114,7 @@
     "벤치마크 경쟁과 세계 시장 진출, 투자 유치와 상장에 도전하세요. 공항을 거치는 출장에서 메모리 조달을 협상하거나 제품을 홍보하고, 성장에 따라 사무실과 지역 지사를 확장합니다. AGI 달성, 인수·합병, 독립 경영 등 선택과 회사 상황에 따른 결말이 기다립니다.",
     "양자화와 응답 속도(TPS)를 조절하기 전 예상 손익을 비교하고, 적용 후 30일간 실제 매출·연산비·고객 이탈을 추적합니다. 운영 담당 터보와 함께 설정 복구나 클라우드 임대 감축을 검토할 수 있습니다.",
     "고객사의 기술 과제에 맞춰 설계를 고르고 시험 결과와 운영 손익을 비교하세요. 구독 사용량과 충전 주기, API 토큰 단가와 결제 방식, 유료·체험 크레딧, API 유통업체 공급 계약까지 세부 운영 정책을 정할 수 있습니다.",
-    "갤러리는 My AI Empire 0.83.1 macOS 빌드를 한국어로 실행해 촬영했습니다. 여러 성장 단계의 회사를 볼 수 있도록 촬영용 세이브로 지역과 경영 화면을 구성했습니다. 일부 이미지·음악 에셋에는 AI 생성 도구를 사용했으며, 제작자의 검수와 선별·수정을 거쳐 적용했습니다."
+    "영상과 스크린샷은 나의 AI 제국 0.84.0의 게임 데이터를 macOS에서 실행해 촬영했습니다. 촬영용 회사로 본사와 출장지를 오가며 여러 장면을 구성했습니다. 일부 이미지·음악 에셋에는 AI 생성 도구를 사용했으며, 제작자의 검수와 선별·수정을 거쳐 적용했습니다."
   ],
   "features": [
     "창업자를 직접 움직이며 직원·시설과 상호작용하는 경영 RPG",
@@ -149,6 +149,12 @@
     "스타트업",
     "싱글 플레이"
   ],
-  "videos": [],
-  "cover": "games/my-ai-empire/cover.webp"
+  "videos": [
+    {
+      "url": "games/my-ai-empire/my-ai-empire-v0840.mp4",
+      "title": "나의 AI 제국 · 게임 플레이",
+      "poster": "games/my-ai-empire/screenshot-v0840-01-title.webp"
+    }
+  ],
+  "cover": "games/my-ai-empire/cover-v0840.webp"
 }
